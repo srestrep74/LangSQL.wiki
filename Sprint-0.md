@@ -1,9 +1,13 @@
 # Problem Description and Software Solution (Miguel)
 In organizations that manage their inventories through tabular (relational) databases, access to data and information can be a limiting and time-consuming process.
+
 The problem is limiting in the sense that not all members of the inventory management team have the technical capability to directly query the database. This creates barriers that prevent agile and transparent access to critical inventory information, such as stock levels, product movements, merchandise turnover, and consumption trends.
 The process is time-consuming because data requests usually must first go through the data analyst. While this professional obtains and processes the requested reports, crucial time is lost that can negatively impact operational and strategic decision-making related to inventory management.
+
 To solve this problem, the creation of an LLM agent is proposed that would allow, through natural language queries, the generation of their SQL language equivalent to access the information contained in the database, generate reports, and provide responses in a quick and precise manner.
+
 The objective is to expand access to crucial information for all members within the organization, facilitating decision-making in inventory management through a more user-friendly, agile, and precise interaction with the data.
+
 For this, a web application is proposed that consists of a graphical interface through which users can make queries, configure alerts, generate reports, and visualize necessary inventory information. Additionally, it will include a backend component that exposes the LLM service, responsible for converting a natural language request into an SQL query to execute against the inventory database.
 
 # Target Audience and Context (JuanMa)
