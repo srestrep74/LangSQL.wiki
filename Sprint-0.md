@@ -10,6 +10,15 @@ The objective is to expand access to crucial information for all members within 
 
 For this, a web application is proposed that consists of a graphical interface through which users can make queries, configure alerts, generate reports, and visualize necessary inventory information. Additionally, it will include a backend component that exposes the LLM service, responsible for converting a natural language request into an SQL query to execute against the inventory database.
 
+# Project team and roles
+
+| Name | Role | Institutional Email |
+|------|------|-------------------|
+| Luisa Maria Alvarez | AI, LLM Integration and Prompting | lmalvarez8@eafit.edu.co |
+| Juan Manuel Gomez | Reports and Data | jmgomezp@eafit.edu.co |
+| Miguel Ángel Hoyos | Testing, Reviews and Continuous Improvement | mahoyosv@eafit.edu.co |
+| Sebastian Restrepo | Architecture and Infrastructure | srestrep74@eafit.edu.co |
+
 # Target Audience and Context (JuanMa)
 
 The Intelligent Agent System for Tabular Data Management is designed to interact with various types of users (especially those without advanced knowledge of tools like SQL) and systems. Below is a description of the types of people who will interact with the system and the software and hardware systems involved.
