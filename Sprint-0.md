@@ -39,7 +39,6 @@ These professionals analyze trends, identify patterns, and make recommendations 
 - Performing complex queries in natural language.
 - Accessing historical data for projections and recommendations.
 
-
 ### Operational Staff
 They are responsible for the daily management of inventory, as well as the reception and dispatch of products. The main interactions operational staff would have with the system include:
 
@@ -67,6 +66,9 @@ This is the technical team responsible for implementing, maintaining, and contin
 - **Servers:** Host the database, LLM model, and user interface.
 - **User Devices:** Computers, tablets, or smartphones used to access the web application.
 - **Networks:** Internet connection to access the cloud-based system.
+
+## Context Diagram
+![image](https://github.com/user-attachments/assets/8b421129-5afe-4f84-be44-a37ff8fe2f60)
 
 # Interaction Process Description (Sebastian)
 
@@ -154,6 +156,18 @@ All these challenges drive the evolution of these tools, encouraging the develop
 # Architecture Design
 ## Scope
 The MVP will focus on integrating tabular data with an AI agent powered by an LLM to process natural language queries about inventory. It will include the generation of synthetic data to simulate real inventory scenarios, enabling model training and evaluation. The system will generate reports on stock status, product turnover, consumption trends, and restocking recommendations. It will also feature an alert system to monitor stock levels and detect critical conditions such as low inventory or data anomalies. A user interface will provide access to reports, alert configuration, and real-time interactions with the agent. These functionalities will support informed decision-making and optimize inventory management.
+
+## Non-Functionals
+
+## Domain Level
+### Description
+### Diagram
+![image](https://github.com/user-attachments/assets/d46b0528-d1e8-45d4-b3d4-da9addab7b30)
+
+## Components Description
+
+## Components Diagram
+![image](https://github.com/user-attachments/assets/0aac9239-271e-4218-98a8-4adda95d9ee7)
 
 # References
 Text2SQL.ai. (n.d.). Convert natural language to SQL queries with AI. Retrieved February 6, 2025, from[ https://www.text2sql.ai](https://www.text2sql.ai/)
