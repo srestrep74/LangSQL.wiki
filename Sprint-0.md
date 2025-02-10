@@ -121,6 +121,8 @@ Below is the flowchart illustrating the interaction process:
 
 ![image](https://github.com/user-attachments/assets/e867ce5d-f912-421b-94a9-805125a84c28)
 
+# Glossary
+
 # Background (Luisa)
 
 The concept of Text-to-SQL has been explored for several decades, but its development has gained greater relevance with the improvement of deep learning algorithms and language models. Initially, natural query systems relied on predefined rules and pattern-based approaches, making them rigid and poorly scalable. With the rise of machine learning, especially transformer-based models like BERT and GPT, systems have improved their ability to interpret ambiguous queries and generate precise SQL queries.
