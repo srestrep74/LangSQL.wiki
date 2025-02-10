@@ -168,6 +168,64 @@ The MVP will focus on integrating tabular data with an AI agent powered by an LL
 
 ## Components Description
 
+### **1. Auth (Authentication)**
+This component manages user authentication and access control, ensuring secure access to system resources.
+
+- **Features:**
+  - **Sign in:** Allows users to log in with their credentials.
+  - **Sign up:** Registers new users in the system.
+  - **Log out:** Logs out the current user.
+
+- **Interactions:**
+  - Provides access to the **Reports**, **Alerts**, and **LLM** subsystems after successful authentication.
+
+---
+
+### **2. Reports**
+This component handles the generation, download, and tracking of system reports. It is essential for providing analytics and exporting data.
+
+- **Features:**
+  - **Create:** Generates new reports based on specific data.
+  - **Download:** Allows downloading of generated reports.
+  - **Track:** Tracks the status or progress of report generation.
+
+- **Interactions:**
+  - Requires authentication from **Auth**.
+  - Interacts with **LLM** for advanced analytics or synthetic data generation.
+
+---
+
+### **3. Alerts**
+This component allows users to configure and manage custom alerts for specific events or changes within the system.
+
+- **Features:**
+  - **Create:** Creates new alerts.
+  - **Notify:** Notifies users about important events.
+  - **Modify:** Modifies existing alerts.
+  - **Delete:** Deletes configured alerts.
+  - **Track:** Tracks the history or status of alerts.
+
+- **Interactions:**
+  - Requires authentication from **Auth**.
+  - Interacts with **LLM** for intelligent analysis and with **Reports** for data-driven alerts.
+
+---
+
+### **4. LLM (Large Language Model)**
+This subsystem implements advanced natural language processing (NLP) and automated analysis capabilities. It enhances system interaction through artificial intelligence.
+
+- **Features:**
+  - **Text to SQL:** Translates natural language queries into SQL.
+  - **Analyze query result:** Analyzes query results to identify patterns or anomalies.
+  - **Rate response:** Evaluates the accuracy of generated responses.
+  - **Create synthetic data:** Generates synthetic data for testing or simulations.
+
+- **Interactions:**
+  - Receives authentication input from **Auth**.
+  - Communicates with **Reports** to enhance report generation and with **Alerts** to provide advanced analysis.
+
+---
+
 ## Components Diagram
 ![image](https://github.com/user-attachments/assets/0aac9239-271e-4218-98a8-4adda95d9ee7)
 
