@@ -179,8 +179,6 @@ This component manages user authentication and access control, ensuring secure a
 - **Interactions:**
   - Provides access to the **Reports**, **Alerts**, and **LLM** subsystems after successful authentication.
 
----
-
 ### **2. Reports**
 This component handles the generation, download, and tracking of system reports. It is essential for providing analytics and exporting data.
 
@@ -192,8 +190,6 @@ This component handles the generation, download, and tracking of system reports.
 - **Interactions:**
   - Requires authentication from **Auth**.
   - Interacts with **LLM** for advanced analytics or synthetic data generation.
-
----
 
 ### **3. Alerts**
 This component allows users to configure and manage custom alerts for specific events or changes within the system.
@@ -209,8 +205,6 @@ This component allows users to configure and manage custom alerts for specific e
   - Requires authentication from **Auth**.
   - Interacts with **LLM** for intelligent analysis and with **Reports** for data-driven alerts.
 
----
-
 ### **4. LLM (Large Language Model)**
 This subsystem implements advanced natural language processing (NLP) and automated analysis capabilities. It enhances system interaction through artificial intelligence.
 
@@ -223,8 +217,6 @@ This subsystem implements advanced natural language processing (NLP) and automat
 - **Interactions:**
   - Receives authentication input from **Auth**.
   - Communicates with **Reports** to enhance report generation and with **Alerts** to provide advanced analysis.
-
----
 
 ## Components Diagram
 ![image](https://github.com/user-attachments/assets/0aac9239-271e-4218-98a8-4adda95d9ee7)
