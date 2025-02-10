@@ -162,6 +162,8 @@ The MVP will focus on integrating tabular data with an AI agent powered by an LL
 ## Non-Functionals
 
 ## Domain Level
+### Diagram
+![image](https://github.com/user-attachments/assets/d596ada6-7b64-41c4-95ef-316d7b5590e2)
 ### Description
 ### Diagram
 ![image](https://github.com/user-attachments/assets/d46b0528-d1e8-45d4-b3d4-da9addab7b30)
