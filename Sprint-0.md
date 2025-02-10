@@ -123,6 +123,18 @@ Below is the flowchart illustrating the interaction process:
 
 # Glossary
 
+## LangChain
+LangChain is a framework for developing applications powered by large language models (LLMs). It provides tools for building chatbots, agents, and other AI-powered applications by integrating various data sources and processing pipelines.
+
+## AI Agent
+An AI agent is an autonomous system capable of perceiving its environment, making decisions, and performing actions to achieve specific objectives. In this application, the AI agent processes user queries and generates responses based on predefined logic and data.
+
+## Modular Monolith
+A modular monolith is a software architecture where an application is structured into separate, well-defined modules but deployed as a single unit. This approach enhances maintainability and scalability while avoiding the complexity of microservices.
+
+## FastAPI
+FastAPI is a modern, high-performance web framework for building APIs with Python. It is based on standard Python type hints and offers automatic validation, asynchronous support, and interactive API documentation.
+
 # Background (Luisa)
 
 The concept of Text-to-SQL has been explored for several decades, but its development has gained greater relevance with the improvement of deep learning algorithms and language models. Initially, natural query systems relied on predefined rules and pattern-based approaches, making them rigid and poorly scalable. With the rise of machine learning, especially transformer-based models like BERT and GPT, systems have improved their ability to interpret ambiguous queries and generate precise SQL queries.
