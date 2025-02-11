@@ -282,6 +282,9 @@ This subsystem implements advanced natural language processing (NLP) and automat
 ## Components Diagram
 ![image](https://github.com/user-attachments/assets/0aac9239-271e-4218-98a8-4adda95d9ee7)
 
+## Architecture Diagram
+![image](https://github.com/user-attachments/assets/ca070299-de58-45ab-950c-c085f8c07206)
+
 # References
 Text2SQL.ai. (n.d.). Convert natural language to SQL queries with AI. Retrieved February 6, 2025, from[ https://www.text2sql.ai](https://www.text2sql.ai/)
 
