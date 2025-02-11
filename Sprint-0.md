@@ -170,6 +170,9 @@ All these challenges drive the evolution of these tools, encouraging the develop
 # Story Mapping
 ![image](https://github.com/user-attachments/assets/c9df5734-7865-4ab5-95fc-3aac9f92c75d)
 
+# Backlog
+[Backlog](https://github.com/users/srestrep74/projects/7/views/1)
+
 # Architecture Design
 ## Scope
 The MVP will focus on integrating tabular data with an AI agent powered by an LLM to process natural language queries about inventory. It will include the generation of synthetic data to simulate real inventory scenarios, enabling model training and evaluation. The system will generate reports on stock status, product turnover, consumption trends, and restocking recommendations. It will also feature an alert system to monitor stock levels and detect critical conditions such as low inventory or data anomalies. A user interface will provide access to reports, alert configuration, and real-time interactions with the agent. These functionalities will support informed decision-making and optimize inventory management.
