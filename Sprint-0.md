@@ -144,16 +144,31 @@ Currently, there are various platforms and projects that have implemented soluti
 - __QueryX:__ This tool converts natural language instructions into SQL statements. Although its documentation doesn't show the internal workings, it indicates the low energy consumption required for its operation compared to conventional generative artificial intelligence, suggesting it might use advanced proprietary natural language processing models, which makes this optimization possible. Therefore, the quality and precision of the information depends on the quality of its model and its context understanding.
 This tool is designed for users who may have no experience with databases and want to interact with them.
 
+![image](https://github.com/user-attachments/assets/12ca0771-b5fc-4180-a9f1-4d4bee1416aa)
+Fuente: [https://github.com/user-attachments/assets/12ca0771-b5fc-4180-a9f1-4d4bee1416aa](https://github.com/user-attachments/assets/12ca0771-b5fc-4180-a9f1-4d4bee1416aa)
+
 - __Text2SQL.ai:__ While this tool serves the same functionality as previously described, it bases its operation on large language models to interpret user inputs and not only create SQL statements but also optimize them. It is compatible with MySQL, PostgreSQL, Oracle, and other databases.
 Since the tool allows the inclusion of database schemas, these improve query precision thanks to the specific context between tables and columns provided by the connection.
 With more power, it is aimed at developers, data analysts, and professionals looking to streamline SQL query generation, which saves time on manual code writing for these professionals.
+
+![image](https://github.com/user-attachments/assets/5d5e8749-a870-4374-be8c-fc74e133271d)
+Fuente: [https://github.com/user-attachments/assets/5d5e8749-a870-4374-be8c-fc74e133271d](https://github.com/user-attachments/assets/5d5e8749-a870-4374-be8c-fc74e133271d)
+
 
 - __Gemini Assistant:__ This assistant is a functionality provided by Google Cloud which helps users generate SQL queries. It's integrated with tools like Cloud SQL Studio and Spanner, which allows not only creating SQL statements but also their completion and explanation directly in their editor.
 Being a tool integrated into the Google Cloud ecosystem, the Gemini assistant has the ability to offer suggestions based on database context and Google's recommended practices.
 The tool is oriented towards Google Cloud users seeking assistance in SQL generation and comprehension, which facilitates working with cloud databases.
 
+![image](https://github.com/user-attachments/assets/70fb6b32-0ddb-4720-bb7e-fe6b6739d663)
+Fuente: [https://github.com/user-attachments/assets/70fb6b32-0ddb-4720-bb7e-fe6b6739d663](https://github.com/user-attachments/assets/70fb6b32-0ddb-4720-bb7e-fe6b6739d663)
+
+
 - __SQL-PaLM:__ This is a framework that improves the adaptation of large language models in Text-to-SQL conversion work. It employs techniques such as instruction fine-tuning and few-shot prompting to improve query generation accuracy. It also has the ability to integrate database-specific content and uses test-time selection methods to improve query accuracy, which has shown advances in benchmarks with Spider and BIRD, indicating its high precision.
 This tool focuses on researchers and professionals seeking to improve interaction between natural language and databases.
+
+![image](https://github.com/user-attachments/assets/1f3f3d50-2ab9-42f8-89b9-506c41170d29)
+Fuente: [https://github.com/user-attachments/assets/1f3f3d50-2ab9-42f8-89b9-506c41170d29](https://github.com/user-attachments/assets/1f3f3d50-2ab9-42f8-89b9-506c41170d29)
+
 
 All these platforms reflect the growing importance of database interaction and the value of the information they generate, facilitating data access and analysis without requiring advanced SQL knowledge. Their impact lies in reducing the technical barrier between users and data querying, democratizing access to information across various sectors.
 
@@ -166,6 +181,8 @@ Some important challenges and issues these projects seek to solve are:
 - Overfitting in trained models, which can limit their ability to generalize to new structures or databases.
 
 All these challenges drive the evolution of these tools, encouraging the development of more robust models, better techniques, and hybrid approaches that combine machine learning with the business rules governing the schema.
+
+The differences among these platforms highlight how various approaches can be applied to solve the same problem, each with unique strengths and methodologies. Our solution seeks to enhance inventory management by enabling users to receive real-time inventory alerts based on natural language input. In addition to facilitating intuitive queries, our system allows users to generate and manage reports through voice commands, making the entire process more accessible, efficient, and user-friendly. By leveraging natural language processing and speech recognition, we aim to bridge the gap between complex inventory data and seamless user interaction, empowering businesses to make informed decisions effortlessly.
 
 # Story Mapping
 ![image](https://github.com/user-attachments/assets/3fdf30d8-3b02-43d0-94f2-de556d7f936a)
