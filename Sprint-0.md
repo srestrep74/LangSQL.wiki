@@ -168,7 +168,7 @@ Some important challenges and issues these projects seek to solve are:
 All these challenges drive the evolution of these tools, encouraging the development of more robust models, better techniques, and hybrid approaches that combine machine learning with the business rules governing the schema.
 
 # Story Mapping
-![image](https://github.com/user-attachments/assets/c9df5734-7865-4ab5-95fc-3aac9f92c75d)
+![image](https://github.com/user-attachments/assets/3fdf30d8-3b02-43d0-94f2-de556d7f936a)
 
 # Backlog
 [Backlog](https://github.com/users/srestrep74/projects/7/views/1)
