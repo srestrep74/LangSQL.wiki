@@ -219,7 +219,7 @@ Represents an alert that a user sets up based on an SQL query. Each alert contai
 ![image](https://github.com/user-attachments/assets/d596ada6-7b64-41c4-95ef-316d7b5590e2)
 ### Description
 ### Diagram
-![image](https://github.com/user-attachments/assets/d46b0528-d1e8-45d4-b3d4-da9addab7b30)
+![image](https://github.com/user-attachments/assets/dd8bb198-eeff-4a42-9647-0068baeceb20)
 
 ## Components Description
 
