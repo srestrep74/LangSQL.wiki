@@ -1,4 +1,4 @@
-# Problem Description and Software Solution (Miguel)
+# Problem Description and Software Solution 
 In organizations that manage their inventories through tabular (relational) databases, access to data and information can be a limiting and time-consuming process.
 
 The problem is limiting in the sense that not all members of the inventory management team have the technical capability to directly query the database. This creates barriers that prevent agile and transparent access to critical inventory information, such as stock levels, product movements, merchandise turnover, and consumption trends.
@@ -19,7 +19,7 @@ For this, a web application is proposed that consists of a graphical interface t
 | Miguel Ángel Hoyos | Testing, Reviews and Continuous Improvement | mahoyosv@eafit.edu.co |
 | Sebastian Restrepo | Architecture and Infrastructure | srestrep74@eafit.edu.co |
 
-# Target Audience and Context (JuanMa)
+# Target Audience and Context 
 
 The Intelligent Agent System for Tabular Data Management is designed to interact with various types of users (especially those without advanced knowledge of tools like SQL) and systems. Below is a description of the types of people who will interact with the system and the software and hardware systems involved.
 
@@ -70,7 +70,7 @@ This is the technical team responsible for implementing, maintaining, and contin
 ## Context Diagram
 ![image](https://github.com/user-attachments/assets/8b421129-5afe-4f84-be44-a37ff8fe2f60)
 
-# Interaction Process Description (Sebastian)
+# Interaction Process Description 
 
 The **Intelligent Agent System for Tabular Data Management** enables different types of users to interact through an intuitive web interface and a **Natural Language Model (LLM)** that allows inventory queries without requiring SQL knowledge.
 
@@ -135,7 +135,7 @@ A modular monolith is a software architecture where an application is structured
 ## FastAPI
 FastAPI is a modern, high-performance web framework for building APIs with Python. It is based on standard Python type hints and offers automatic validation, asynchronous support, and interactive API documentation.
 
-# Background (Luisa)
+# Background 
 
 The concept of Text-to-SQL has been explored for several decades, but its development has gained greater relevance with the improvement of deep learning algorithms and language models. Initially, natural query systems relied on predefined rules and pattern-based approaches, making them rigid and poorly scalable. With the rise of machine learning, especially transformer-based models like BERT and GPT, systems have improved their ability to interpret ambiguous queries and generate precise SQL queries.
 
