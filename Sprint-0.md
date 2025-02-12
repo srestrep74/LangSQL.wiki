@@ -196,6 +196,40 @@ The MVP will focus on integrating tabular data with an AI agent powered by an LL
 
 ## Non-Functionals
 
+### NF1: Data Encryption
+- All user passwords and database credentials must be securely hashed using industry-standard algorithms (e.g., bcrypt with a minimum work factor of 12).
+
+### NF2: Authentication & Authorization
+- The system must enforce a maximum of five failed login attempts before temporarily locking the account for 15 minutes.
+- Session tokens must expire after 24 hours of inactivity.
+
+### NF3: User Interface
+- New users must be able to complete basic queries within five minutes of first use.
+- The system must be fully responsive and provide a visually appealing experience on all devices, including smartphones, tablets, and PCs.
+- The web application must be compatible with the latest versions of Chrome, Firefox, Safari, and Edge.
+
+### NF4: Error Handling
+- Error messages must be clear, actionable, and written in non-technical language.
+- When a natural language query fails, the system must suggest corrections or alternative phrasings.
+
+### NF5: Code Quality
+- A minimum of 80% test coverage must be maintained for all business logic.
+- All code must comply with established linting rules.
+
+### NF6: Documentation
+- API documentation must be auto-generated and kept in sync with the codebase using Swagger.
+- A README file must be maintained with up-to-date setup and deployment instructions.
+
+### NF7: Testing
+- The automated test suite must complete within 10 minutes.
+- Integration tests must cover all critical paths.
+- End-to-end (E2E) tests must ensure coverage of all main user workflows.
+
+### NF8: Response Time
+- Natural language to SQL conversion must be completed within 10 seconds.
+- SQL query execution must return results within 10 seconds for 95% of queries.
+- Report generation for standard reports must complete within 10 seconds.
+
 ## Domain Level
 This domain diagram represents the structure of a system that manages users, SQL queries, and alerts. The system allows users to generate SQL queries from natural language prompts, store query history, and configure alerts based on query results.  
 
