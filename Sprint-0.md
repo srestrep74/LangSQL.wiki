@@ -185,7 +185,7 @@ All these challenges drive the evolution of these tools, encouraging the develop
 The differences among these platforms highlight how various approaches can be applied to solve the same problem, each with unique strengths and methodologies. Our solution seeks to enhance inventory management by enabling users to receive real-time inventory alerts based on natural language input. In addition to facilitating intuitive queries, our system allows users to generate and manage reports through voice commands, making the entire process more accessible, efficient, and user-friendly. By leveraging natural language processing and speech recognition, we aim to bridge the gap between complex inventory data and seamless user interaction, empowering businesses to make informed decisions effortlessly.
 
 # Story Mapping
-![image](https://github.com/user-attachments/assets/3fdf30d8-3b02-43d0-94f2-de556d7f936a)
+![image](https://github.com/user-attachments/assets/14755c9d-03f2-456f-b7e6-8a131ec4691e)
 
 # Backlog
 [Backlog](https://github.com/users/srestrep74/projects/7/views/1)
