@@ -274,7 +274,40 @@ Represents an alert that a user sets up based on an SQL query. Each alert contai
 
 ### Diagram
 ![image](https://github.com/user-attachments/assets/d596ada6-7b64-41c4-95ef-316d7b5590e2)
+
 ### Description
+This is an Entity-Relationship Diagram (ERD) representing a warehouse management system. It consists of five entities: Product, Category, WarehouseProduct, Warehouse, and Employee, with the following details:
+
+### 1. Product
+
+- Attributes: `id (PK)`, `name`, `description`, `standard_cost`, `profit`, `price`, and `category_id (FK)`.
+- Represents the items stored in warehouses. Each product belongs to a category.
+
+### 2. Category
+
+- Attributes: `id (PK)`, `name`.
+- Defines different categories for products.
+
+### 3. WarehouseProduct (junction table)
+
+- Attributes: `id (PK)`, `product_id (FK)`, `warehouse_id (FK)`, `quantity`.
+- Represents the many-to-many relationship between **Product** and **Warehouse**, storing information about the quantity of each product in each warehouse.
+
+### 4. Warehouse
+
+- Attributes: `id (PK)`, `region`, `country`, `state`, `city`, `postal_code`, `address`, `name`.
+- Store details about each warehouse.
+
+### 5. Employee
+
+- Attributes: `id (PK)`, `name`, `email`, `phone`, `hire_date`, `job_title`, `warehouse_id (FK)`.
+- Represents employees working in a specific warehouse.
+
+### Relationships:
+- **Product** is linked to **Category** via `category_id (FK)`.
+- **WarehouseProduct** links **Product** and **Warehouse**, creating a many-to-many relationship.
+- **Employee** is associated with **Warehouse** through `warehouse_id (FK)`.
+
 ### Diagram
 ![image](https://github.com/user-attachments/assets/b0ffabfd-cb22-4f45-bfa7-518a84be87e5)
 
