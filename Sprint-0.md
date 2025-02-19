@@ -370,7 +370,7 @@ This subsystem implements advanced natural language processing (NLP) and automat
 ![image](https://github.com/user-attachments/assets/051e2ac9-2d8f-4e39-915b-413087c54b3f)
 
 # Evidences
-[https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO](Evidences)
+[Evidences](https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO)
 
 # References
 Text2SQL.ai. (n.d.). Convert natural language to SQL queries with AI. Retrieved February 6, 2025, from[ https://www.text2sql.ai](https://www.text2sql.ai/)
