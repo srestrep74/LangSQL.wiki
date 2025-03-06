@@ -5,7 +5,7 @@
 ### Business Description
 LangSQL is a SaaS solution that democratizes access to enterprise data, eliminating technical barriers that have traditionally limited information access within organizations. The platform transforms the complex management of relational databases into an accessible experience through an intuitive interface and artificial intelligence technologies,converting natural language to SQL queries allowing small and medium-sized enterprises to make data-driven decisions without requiring advanced technical knowledge.
 
-### Founders/Management Team
+### Founders - Management Team
 * **Luisa Alvarez:** She is a highly skilled professional with extraordinary ability in data analysis and artificial intelligence. She will be responsible for making strategic data-driven decisions, transforming complex information into actionable insights. She will implement advanced artificial intelligence models to develop innovative business solutions that optimize processes and generate competitive advantages. Her experience in machine learning and predictive analysis will allow her to anticipate market trends and adapt strategies in real time.
 
 * **Juan Gomez:** He is a technology expert with outstanding skills in DevOps and systems architecture. He will be responsible for designing and maintaining a robust infrastructure that ensures the application is scalable and highly available for clients, guaranteeing excellent service even during peak demand. He will implement continuous integration and deployment methodologies so that releases are carried out quickly, effectively, orderly, and transparently for users, minimizing disruptions and maximizing the quality of the final product.
