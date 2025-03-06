@@ -1,11 +1,11 @@
-#Executive Summary
+# Executive Summary
 
-#Business Description
+# Business Description
 
-#Market analysis
+# Market analysis
 
-#Product - LangSQL
+# Product - LangSQL
 
-#Implementation
+# Implementation
 
-#Risk and Contingency Analysis
+# Risk and Contingency Analysis
