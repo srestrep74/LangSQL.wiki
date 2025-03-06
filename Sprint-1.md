@@ -49,6 +49,53 @@ Direct competitors include Queryx, which is strong in text to SQL conversion but
 * Establish LangSQL as a leading brand in digital transformation for SMEs by 2035, achieving a Net Promoter Score (NPS) above 70, annually publishing an impact report documenting how the platform has transformed decision-making in more than 1,000 organizations.
 
 
+## Business Description
+
+### History and background
+Historically, access to and analysis of business data have been limited by significant technical barriers, creating a "bottleneck" in the democratization of information within organizations. Before LangSQL, companies faced the following challenges and used these approaches:
+
+#### Traditional data access methods
+Historically, access to and analysis of business data have been limited by significant technical barriers, creating a "bottleneck" in the democratization of information within organizations. Before LangSQL, companies faced the following challenges and used these approaches:
+
+**Traditional data access methods**
+1. Dependence on technical specialists
+* Tickets to data analyst teams: Operational areas had to formally request reports or queries, generating delays of days or weeks.
+* High costs: Hiring specialized personnel or external consultants for data extraction and analysis tasks.
+
+2. Tools with high technical barriers
+* Database IDEs: Tools such as SQL Server Management Studio, MySQL Workbench, or pgAdmin required knowledge of SQL and data structures.
+* Visual query interfaces: Although they offered drag-and-drop interfaces, they still demanded understanding of relationships between tables and database concepts.
+* Predefined dashboards: Offered static visualizations that did not allow dynamic exploration or answering emerging questions.
+
+3. Partial solutions with limitations
+* Data visualization tools (Power BI, Tableau, Looker): Required complex initial configuration and technical knowledge for modifications.
+* Excel exports: Generated outdated information silos and version control problems.
+* Scheduled reports: Inflexible to changing needs and ad-hoc queries.
+
+4. Challenges in data culture
+* Intuition-based decision making: Given the difficulty of accessing data, many decisions were made without analytical support.
+* Underutilization of data assets: Organizations with valuable stored data that remained inaccessible to most employees.
+* Limited data literacy: Lack of analytical capability development in non-technical teams.
+
+**Consequences of the traditional model**
+* Extended response times: Prolonged decision cycles, reducing organizational agility.
+* Dependence on intermediaries: Potentially biased or incomplete interpretations.
+* Technical team overload: Analysts dedicated to repetitive, low-value-added tasks.
+* Information inequality: Limited access to crucial information based on technical capabilities, not operational needs.
+* Lost opportunities: Inability to detect trends or react promptly to emerging data.
+
+This historical context demonstrates the critical need for a solution like LangSQL, which removes these technical barriers and democratizes access to business data, radically transforming the way organizations interact with their strategic information.
+
+### Mission
+To democratize business information access by transforming how small and medium-sized enterprises interact with their data. We aim to empower professionals across all areas by eliminating the technical barriers that have historically limited strategic understanding and utilization of information, through an intuitive, accessible, and intelligent platform.
+
+### Vision
+By 2034, become the leading Latin American solution provider for data democratization, globally recognized for our ability to convert complex data into actionable information for any professional, regardless of their technical knowledge. We aspire to be the catalyst that drives digital transformation for small and medium-sized enterprises, enabling them to make strategic decisions with the same effectiveness as large technology corporations.
+
+
+
+
+
 ## Market analysis
 
 ## Product - LangSQL
