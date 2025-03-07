@@ -92,11 +92,153 @@ To democratize business information access by transforming how small and medium-
 ### Vision
 By 2034, become the leading Latin American solution provider for data democratization, globally recognized for our ability to convert complex data into actionable information for any professional, regardless of their technical knowledge. We aspire to be the catalyst that drives digital transformation for small and medium-sized enterprises, enabling them to make strategic decisions with the same effectiveness as large technology corporations.
 
-
-
-
-
 ## Market analysis
+
+### Market research
+**Primary Decision-Makers**
+
+_Characteristics:_
+
+* CIOs and CTOs (Chief Information Officers and Chief Technology Officers): Professionals responsible for technological strategy and the implementation of systems that align technology with business objectives.
+
+* IT Managers: Oversee daily operations of information systems, ensuring efficiency and security.
+
+* Operations Directors: Focus on optimizing operational processes, where technology plays a crucial role in enhancing efficiency.
+
+* SME General Managers: Leaders with a comprehensive view of the business, interested in technological solutions that boost competitiveness and efficiency.
+
+_Profile:_
+
+* Professionals aged between 35 and 55, with extensive experience and responsibility in making technological decisions that directly impact the company's efficiency and competitiveness.
+
+_Motivations:_
+
+* Resource optimization.
+
+* Cost reduction.
+
+* Improvement of operational efficiency.
+
+* Implementation of innovative solutions that add value.
+
+**End Users**
+
+_Profiles:_
+
+* Marketing Teams: Need to analyze market data and consumer behavior to design effective strategies.
+
+* Financial Departments: Require access to accurate data for financial reporting and profitability analysis.
+
+* Sales Teams: Seek information on sales trends, product performance, and customer behavior.
+
+* Human Resources: Manage data related to personnel, performance evaluations, and training needs.
+
+* Logistics and Inventory Areas: Need real-time data to efficiently manage supply chains and inventory.
+
+_Common Characteristics:_
+
+* Need for data access without requiring advanced technical knowledge.
+
+* Seeking autonomy in information management.
+
+* Require quick insights for informed decision-making.
+
+**Potential Markets**
+
+_Priority Sectors:_
+
+* Retail: The adoption of digital technologies in this sector has been significant, aiming to improve customer experience and optimize operations.
+
+* Manufacturing: Digital transformation in manufacturing focuses on automation and process efficiency.
+
+* Services: Service companies seek technological solutions that allow them to offer added value to their customers and improve operational efficiency.
+
+_Employee Range:_
+
+* Companies with between 20 and 250 employees, representing a significant portion of SMEs in Colombia and Latin America.
+
+_Initial Geographic Focus:_
+
+Colombia, with projection towards Latin America. It is relevant to note that, according to data from the Economic Commission for Latin America and the Caribbean (ECLAC), the adoption of digital technologies in the region in 2024 has been increasing, representing an opportunity for the implementation of solutions like LangSQL.
+
+### Market segmentation - Target Customers
+
+_**Strategy**_
+
+After careful analysis of potential market segments, LangSQL has identified the retail sector as the primary focus for initial market entry. While our solution can provide value across multiple industries, a targeted approach in retail will allow us to maximize impact and refine our product offering before expanding to other sectors.
+
+_Rationale for Retail Focus_
+
+1. Inventory Management as an Ideal Entry Point
+Retail businesses rely heavily on inventory data for day-to-day operations. This presents an ideal entry point for LangSQL for several reasons:
+
+* Critical Business Function: Inventory management directly impacts profitability, customer satisfaction, and operational efficiency
+* Data-Intensive Process: Retailers typically maintain large, complex inventory databases that are updated frequently
+* Technical Barrier Existence: Many retail employees who need inventory data lack SQL knowledge, creating exactly the pain point LangSQL addresses
+* Clear ROI Measurement: Improvements in inventory management yield quantifiable financial benefits through reduced stockouts, optimized carrying costs, and decreased obsolescence
+
+2. High Value Generation
+The retail sector stands to gain exceptional value from LangSQL's capabilities:
+
+* Demand Forecasting: Store managers and purchasing teams can query historical sales data to predict future demand without relying on technical staff
+* Margin Analysis: Financial teams can explore pricing strategies and product profitability across store locations independently
+* Cross-Selling Opportunities: Marketing teams can identify product affinities and purchasing patterns without specialized analysis skills
+* Seasonal Planning: Operations teams can analyze yearly patterns to optimize staffing and inventory levels with self-service data access
+
+3. Product Development Benefits
+Focusing on retail inventory use cases provides significant advantages for initial product development:
+
+* Well-Defined Schema: Retail inventory databases typically follow standard structures, allowing us to optimize our NL-to-SQL conversion for common query patterns
+* Rich Test Environment: The diversity of inventory queries provides an excellent training ground for our AI capabilities
+* Measurable Success Metrics: Inventory management offers clear KPIs to demonstrate product effectiveness (inventory turns, stockout reduction, etc.)
+* Scalable Use Cases: Solutions developed for inventory can be gradually expanded to other retail functions like customer analytics, marketing, and finance
+
+_**Primary Decision-Makers**_
+
+* Retail Operations Directors: Particularly concerned with inventory efficiency and store performance metrics
+* IT Managers in Retail Organizations: Often managing legacy systems with valuable data that is difficult to access
+* Retail SME General Managers: Typically lacking dedicated data teams while still needing data-driven insights
+
+These professionals (35-55 years old) typically face growing pressure to digitally transform their businesses while managing limited technical resources and tight margins.
+
+_**End Users in Retail**_
+
+* Store Managers: Need inventory insights for day-to-day operations
+* Purchasing Teams: Require historical sales data to inform buying decisions
+* Category Managers: Need product performance data across locations and time periods
+* Marketing Teams: Seek customer purchasing pattern insights
+* Financial Analysts: Need margin and performance data across product categories
+
+The common thread among these users is their need for timely data access without technical SQL knowledge, coupled with the autonomy to explore data as business questions arise.
+ 
+### Competitive Analysis
+_**Competitors**_
+
+**Queryx**
+
+Strengths: Conversion of text to SQL, facilitating the generation of queries without the need to write SQL code manually.
+
+Limitations: Although it simplifies query creation, it may require some technical knowledge for effective implementation.
+
+**Text2SQL.ai**
+
+Strengths: Natural language processing that allows users to write queries in everyday language, which are translated into SQL.
+
+Limitations: Focused solely on query translation, without offering a comprehensive data management solution.
+
+**AWS Q Solutions**
+
+Strengths: Robust and scalable infrastructure, with a wide range of cloud services that support various business needs.
+
+Limitations: Complex implementation that may require specialized personnel, high costs, and cloud dependency, which can be a disadvantage for companies that prefer on-premise solutions.
+
+**LangSQL Competitive Advantages**
+1. Cloud infrastructure independence
+2. Comprehensive data management suite
+3. Truly intuitive interface
+4. Flexible pricing model
+5. Focus on data democratization
+
 
 ## Product - LangSQL
 
