@@ -447,9 +447,44 @@ Week | Focus | Activities
 -- | -- | --
 Week 1 | MVP Definition | - Prioritization of essential features<br>- Scope definition<br>- Establishment of success criteria
 Week 2 | System Architecture | - Technical architecture design<br>- Technology selection<br>- API interface definition
-Week 3 | Prototyping | - UI wireframe creation<br>- User flow design<br>- Technical concept validation
+Week 3 | Prototyping | - User flow design<br>- Technical concept validation
 Week 4 | Technical Planning | - Detailed backlog creation<br>- Task estimation<br>- Development environment setup
 
+<h4>Phase 2: Core Development (Weeks 5-8)</h4>
+
+Week | Focus | Activities
+-- | -- | --
+Week 5 | Basic Infrastructure | - Environment configuration<br>- Basic CI/CD implementation<br>- Repository and branch setup
+Week 6 | NL to SQL Conversion | - LLM integration<br>- Natural language processing implementation<br>- SQL conversion prompt development
+Week 7 | Database Connectivity | - Development of main database connectors<br>- Schema discovery implementation
+Week 8 | Synthetic Data Generator | - Data generation engine development<br>- Relationship preservation implementation<br>- Usability test
+
+<h4>Phase 3: Alerts, Reports and Authentication (Weeks 9-12)</h4>
+
+Week | Focus | Activities
+-- | -- | --
+Week 9 | Alert System | - Monitoring framework development<br>- Threshold configuration implementation<br>- Basic notification system creation
+Week 10 | Reporting System | - Basic report template development<br>- Generation mechanism implementation<br>- Export functionality creation
+Week 11 | Authentication System | - User authentication implementation<br>- Permission management development<br>- Azure AD integration
+Week 12 | UI/UX Refinement | - User interface improvements<br>- Identified bug fixes<br>- Performance optimization
+
+<h4>Phase 4: Testing and Deployment (Weeks 13-16)</h4>
+
+Week | Focus | Activities
+-- | -- | --
+Week 13 | System Testing | - Integration testing<br>- Performance testing<br>- Basic security testing
+Week 14 | Documentation and Preparation | - Technical documentation creation<br>- User guide development<br>- Training material preparation
+Week 15 | Pre-production Deployment | - Pre-production environment configuration<br>- Deployment testing<br>- Identified issue resolution
+Week 16 | MVP Launch | - Production deployment
+
+<h3>Key MVP Milestones</h3>
+
+Milestone | Target Date | Success Criteria
+-- | -- | --
+M1: Design Completion | End of Week 4 | - Documented architecture<br>- Approved prototypes<br>- Prioritized backlog
+M2: Core Functionality | End of Week 8 | - Functional NL to SQL conversion<br>- Operational DB connectors<br>- Working synthetic data generator
+M3: Complementary Features | End of Week 12 | - Operational alert system<br>- Basic reports implemented<br>- Working authentication
+M4: MVP Launched | End of Week 16 | - Deployed application<br>- Complete documentation<br>- Stable system in production
 
 <hr>
 <h2>Risk and Contingency Analysis</h2>
