@@ -384,8 +384,103 @@ Enterprise Plan
 
 
 ## Implementation
+### Resources Overview
+LangSQL implements a modular monolithic architecture that balances development agility with system maintainability. The system will be deployed on Microsoft Azure to leverage its robust cloud infrastructure, scalability features, and enterprise-grade security.
 
+### Technology Stack
+**Frontend Application**
+* Framework: Vue.js for its lightweight, high-performance reactivity system
+* State Management: Pinia for predictable state management
+* UI Components: Custom component library with responsive design principles
+* API Communication: Axios for REST API integration
 
+**Backend Application**
+* Framework: FastAPI (Python) for high-performance API development with automatic documentation
+* Database Connectors: SQLAlchemy for SQL databases integration
+* MongoDB Driver: PyMongo for domain data storage and Pydantic for models
+* LLM Integration: Langchain framework for orchestrating LLM interactions with Gemini
+
+**Data Storage**
+* SQL Database: User Relational Database (configurable to connect to client databases)
+* Document Database: MongoDB for storing domain-specific data, query history, and user preferences
+* LangSQL Storage: Dedicated database for storing system metadata, user configurations, and analytics
+
+### Communication Flow
+User Query Processing:
+* User inputs natural language query via the Vue.js frontend
+* Query is sent to the FastAPI backend via REST API
+* Backend preprocesses and contextualizes the query
+
+Natural Language to SQL Conversion:
+* Preprocessed query is sent to the LLM component
+* LLM generates SQL 
+* Conversion process is logged for auditing and improvement
+
+Database Interaction:
+* Validated SQL queries are executed against the target database
+* Results are processed and formatted according to user preferences
+
+Result Visualization:
+* The results of the SQL query are sent again the model for deep analysis
+* Query results are returned to the frontend
+* Frontend renders appropriate visualizations based on data types
+
+### Schedule
+<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 1: Design and Architecture (Weeks 1-4)</h3>
+<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Week | Focus | Activities
+-- | -- | --
+Week 1 | MVP Definition | - Prioritization of essential features<br>- Scope definition<br>- Establishment of success criteria
+Week 2 | System Architecture | - Technical architecture design<br>- Technology selection<br>- API interface definition
+Week 3 | Prototyping | - UI wireframe creation<br>- User flow design<br>- Technical concept validation
+Week 4 | Technical Planning | - Detailed backlog creation<br>- Task estimation<br>- Development environment setup
+
+</pre>
+
+<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 2: Core Development (Weeks 5-8)</h3>
+<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Week | Focus | Activities
+-- | -- | --
+Week 5 | Basic Infrastructure | - Environment configuration<br>- Basic CI/CD implementation<br>- Repository and branch setup
+Week 6 | NL to SQL Conversion | - LLM integration<br>- Natural language processing implementation<br>- SQL conversion prompt development
+Week 7 | Database Connectivity | - Development of main database connectors<br>- Schema discovery implementation
+Week 8 | Synthetic Data Generator | - Data generation engine development<br>- Relationship preservation implementation<br>- Usability test
+
+</pre>
+
+<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 3: Alerts, Reports and Authentication (Weeks 9-12)</h3>
+<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Week | Focus | Activities
+-- | -- | --
+Week 9 | Alert System | - Monitoring development<br>- Threshold configuration implementation<br>- Basic notification system creation
+Week 10 | Reporting System | - Basic report template development<br>- Export functionality creation
+Week 11 | Authentication System | - User authentication implementation
+Week 12 | UI/UX Refinement | - User interface improvements<br>- Identified bug fixes<br>- Performance optimization
+
+</pre>
+<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 4: Testing and Deployment (Weeks 13-16)</h3>
+<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Week | Focus | Activities
+-- | -- | --
+Week 13 | System Testing | - Integration testing<br>- Performance testing<br>- Basic security testing
+Week 14 | Documentation and Preparation | - Technical documentation creation<br>- User guide development<br>- Training material preparation
+Week 15 | Pre-production Deployment | - Pre-production environment configuration<br>- Deployment testing<br>- Identified issue resolution
+Week 16 | MVP Launch | - Production deployment
+
+</pre>
+
+### Milestones
+ 
+<h2 class="text-xl font-bold text-text-200 mt-1 -mb-0.5" level="2">Key MVP Milestones</h2>
+<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Milestone | Target Date | Success Criteria
+-- | -- | --
+M1: Design Completion | End of Week 4 | - Documented architecture<br>- Approved prototypes<br>- Prioritized backlog
+M2: Core Functionality | End of Week 8 | - Functional NL to SQL conversion<br>- Operational DB connectors<br>- Working synthetic data generator
+M3: Complementary Features | End of Week 12 | - Operational alert system<br>- Basic reports implemented<br>- Working authentication
+M4: MVP Launched | End of Week 16 | - Deployed application<br>- Complete documentation<br>- Stable system in production
+
+</pre>
 
 ## Risk and Contingency Analysis
 ### Risk Categorization
