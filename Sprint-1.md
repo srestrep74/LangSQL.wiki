@@ -1,433 +1,448 @@
-# Business Plan
+<html><head></head><body><h1>Business Plan</h1>
+<h2>Executive Summary</h2>
+<h3>Business Description</h3>
+<p>LangSQL is a SaaS solution that democratizes access to enterprise data, eliminating technical barriers that have traditionally limited information access within organizations. The platform transforms the complex management of relational databases into an accessible experience through an intuitive interface and artificial intelligence technologies, converting natural language to SQL queries allowing small and medium-sized enterprises to make data-driven decisions without requiring advanced technical knowledge.</p>
+<p>LangSQL offers automated synthetic data generation that creates realistic data sets while preserving the original structure and complying with privacy standards. It features natural language queries that intelligently convert everyday language to precise SQL queries with multilingual support (Spanish and English). The platform includes automated report generation with intuitive and configurable visualizations that can be exported in multiple formats. Additionally, it provides an alert system for monitoring key indicators with flexible threshold configuration and notifications via email and web.</p>
+<h3>Founders - Management Team</h3>
+<ul>
+<li>
+<p><strong>Luisa Alvarez:</strong> A highly skilled professional with extraordinary ability in data analysis and artificial intelligence. She will be responsible for making strategic data-driven decisions, transforming complex information into actionable insights. She will implement advanced artificial intelligence models to develop innovative business solutions that optimize processes and generate competitive advantages. Her experience in machine learning and predictive analysis will allow her to anticipate market trends and adapt strategies in real time.</p>
+</li>
+<li>
+<p><strong>Juan Gomez:</strong> A technology expert with outstanding skills in DevOps and systems architecture. He will be responsible for designing and maintaining a robust infrastructure that ensures the application is scalable and highly available for clients, guaranteeing excellent service even during peak demand. He will implement continuous integration and deployment methodologies so that releases are carried out quickly, effectively, orderly, and transparently for users, minimizing disruptions and maximizing the quality of the final product.</p>
+</li>
+<li>
+<p><strong>Miguel Hoyos:</strong> A natural communicator who brilliantly combines technical skills with communication abilities. He will be responsible for delivering convincing business pitches, managing strategic relationships with key sponsors and stakeholders, and leading interaction with new clients and loyalty building with existing ones. His ability to translate complex technical concepts into clear value propositions will strengthen the company's position in the market and facilitate strategic alliances that drive sustained growth.</p>
+</li>
+<li>
+<p><strong>Sebastian Restrepo:</strong> An exceptional developer with profound skill in programming and code best practices. He will be responsible for leading the technical development to ensure the application is scalable, secure, and integrable with other systems at the software level. He will implement modular architectures and optimal design patterns that facilitate product maintenance and evolution, ensuring that the code is clean, well-documented, and meets the highest quality standards. His focus on security and performance will guarantee a superior user experience.</p>
+</li>
+</ul>
+<h3>Product</h3>
+<p>LangSQL offers automated synthetic data generation that creates realistic data sets while preserving the original structure and complying with privacy standards. It features natural language queries that intelligently convert everyday language to precise SQL queries with multilingual support (Spanish and English). The platform includes automated report generation with intuitive and configurable visualizations that can be exported in multiple formats. Additionally, it provides an alert system for monitoring key indicators with flexible threshold configuration and notifications via email and web.</p>
+<h3>Target Market</h3>
+<p>The primary decision makers include CIOs, CTOs, IT Managers, Operations Directors, and SME General Managers, typically professionals between 35-55 years old with responsibility for technological decisions. The end users consist of Marketing Teams, Financial Departments, Sales Teams, Human Resources, and Logistics and Inventory Areas who need data access without advanced technical knowledge and seek autonomy in information management. The potential markets focus on Retail, Manufacturing, and Services sectors, businesses with 20-250 employees, with an initial geographic focus on Colombia and plans for Latin American expansion.</p>
+<h3>Competition</h3>
+<p>Direct competitors include Queryx, which is strong in text to SQL conversion but requires technical knowledge for execution; Text2SQL.ai, which excels at natural language processing but is limited to query translation; and AWS Solutions, which offers robust infrastructure but comes with complex implementation, high costs, and cloud dependency. LangSQL's competitive advantages include cloud infrastructure independence, a comprehensive data management suite, a truly intuitive interface, a flexible pricing model, and a focus on data democratization.</p>
+<h3>Objectives</h3>
+<h4>Short-Term (1 year)</h4>
+<ul>
+<li>
+<p>Acquire 10 corporate clients in Colombia by Q4 2026, focusing on retail, manufacturing, and service sectors with companies of 20-250 employees, generating monthly recurring revenue.</p>
+</li>
+<li>
+<p>Achieve a customer satisfaction rate of 85% by the end of 2026, through a structured product validation process that includes at least 2 feedback cycles per client.</p>
+</li>
+<li>
+<p>Implement 15 priority functional improvements based on user feedback before Q3 2026, documenting the impact of each improvement on key metrics such as response time and natural language to SQL conversion accuracy.</p>
+</li>
+<li>
+<p>Document 5 detailed success cases by Q4 2026, demonstrating ROI and impact on client decision-making, with specific metrics such as reduced time in data access and expansion of personnel capable of making data-driven decisions.</p>
+</li>
+<li>
+<p>Generate monthly recurring revenue (MRR) by December 2026, with customer retention exceeding 90% and an established average subscription value (ARPU).</p>
+</li>
+</ul>
+<h4>Long-Term (10 years)</h4>
+<ul>
+<li>
+<p>Position LangSQL among the top 3 data democratization solutions in Latin America by 2035, measured by market share, brand recognition, and comparative evaluations by technology sector analysts.</p>
+</li>
+<li>
+<p>Expand the portfolio to 1,200 active clients by 2035, with presence in at least 8 Latin American countries, maintaining a satisfaction rate above 90%.</p>
+</li>
+<li>
+<p>Complete international expansion to 3 key geographic regions (North America, Europe, and Asia) by 2035, establishing local offices and adapting the product to the specific needs of each market.</p>
+</li>
+<li>
+<p>Develop an integration ecosystem with at least 25 leading enterprise software tools by 2035, creating a documented public API and a technology partner program with at least 15 certified integrations.</p>
+</li>
+<li>
+<p>Establish LangSQL as a leading brand in digital transformation for SMEs by 2035, achieving a Net Promoter Score (NPS) above 70, annually publishing an impact report documenting how the platform has transformed decision-making in more than 1,000 organizations.</p>
+</li>
+</ul>
+<hr>
+<h2>Business Description</h2>
+<h3>History and Background</h3>
+<p>Historically, access to and analysis of business data have been limited by significant technical barriers, creating a "bottleneck" in the democratization of information within organizations. Before LangSQL, companies faced the following challenges and used these approaches:</p>
+<h4>Traditional Data Access Methods</h4>
+<ol>
+<li>
+<p><strong>Dependence on technical specialists</strong></p>
+<ul>
+<li>Tickets to data analyst teams: Operational areas had to formally request reports or queries, generating delays of days or weeks.</li>
+<li>High costs: Hiring specialized personnel or external consultants for data extraction and analysis tasks.</li>
+</ul>
+</li>
+<li>
+<p><strong>Tools with high technical barriers</strong></p>
+<ul>
+<li>Database IDEs: Tools such as SQL Server Management Studio, MySQL Workbench, or pgAdmin required knowledge of SQL and data structures.</li>
+<li>Visual query interfaces: Although they offered drag-and-drop interfaces, they still demanded understanding of relationships between tables and database concepts.</li>
+<li>Predefined dashboards: Offered static visualizations that did not allow dynamic exploration or answering emerging questions.</li>
+</ul>
+</li>
+<li>
+<p><strong>Partial solutions with limitations</strong></p>
+<ul>
+<li>Data visualization tools (Power BI, Tableau, Looker): Required complex initial configuration and technical knowledge for modifications.</li>
+<li>Excel exports: Generated outdated information silos and version control problems.</li>
+<li>Scheduled reports: Inflexible to changing needs and ad-hoc queries.</li>
+</ul>
+</li>
+<li>
+<p><strong>Challenges in data culture</strong></p>
+<ul>
+<li>Intuition-based decision making: Given the difficulty of accessing data, many decisions were made without analytical support.</li>
+<li>Underutilization of data assets: Organizations with valuable stored data that remained inaccessible to most employees.</li>
+<li>Limited data literacy: Lack of analytical capability development in non-technical teams.</li>
+</ul>
+</li>
+</ol>
+<h4>Consequences of the Traditional Model</h4>
+<ul>
+<li>Extended response times: Prolonged decision cycles, reducing organizational agility.</li>
+<li>Dependence on intermediaries: Potentially biased or incomplete interpretations.</li>
+<li>Technical team overload: Analysts dedicated to repetitive, low-value-added tasks.</li>
+<li>Information inequality: Limited access to crucial information based on technical capabilities, not operational needs.</li>
+<li>Lost opportunities: Inability to detect trends or react promptly to emerging data.</li>
+</ul>
+<p>This historical context demonstrates the critical need for a solution like LangSQL, which removes these technical barriers and democratizes access to business data, radically transforming the way organizations interact with their strategic information.</p>
+<h3>Mission</h3>
+<p>To democratize business information access by transforming how small and medium-sized enterprises interact with their data. We aim to empower professionals across all areas by eliminating the technical barriers that have historically limited strategic understanding and utilization of information, through an intuitive, accessible, and intelligent platform.</p>
+<h3>Vision</h3>
+<p>By 2034, become the leading Latin American solution provider for data democratization, globally recognized for our ability to convert complex data into actionable information for any professional, regardless of their technical knowledge. We aspire to be the catalyst that drives digital transformation for small and medium-sized enterprises, enabling them to make strategic decisions with the same effectiveness as large technology corporations.</p>
+<h3>Core Values</h3>
+<ol>
+<li>
+<p><strong>Knowledge Democratization</strong><br>
+We firmly believe that knowledge should not be a privilege for the few. We work tirelessly to ensure that every organization member can access, understand, and utilize strategic data, regardless of their technical background.</p>
+</li>
+<li>
+<p><strong>Continuous Innovation</strong><br>
+Technology evolves constantly, and we evolve with it. We maintain an unwavering commitment to continuous improvement, research, and development of solutions that simplify interaction with complex data.</p>
+</li>
+<li>
+<p><strong>Transparency</strong><br>
+Clarity is our fundamental philosophy. We provide tools that not only convert data but explain the process, generating trust and understanding in every query and result.</p>
+</li>
+<li>
+<p><strong>Ethical Responsibility</strong><br>
+We protect the integrity of data and our clients' privacy as a sacred principle. Every technological development is grounded in ethical information management principles.</p>
+</li>
+<li>
+<p><strong>Organizational Empowerment</strong><br>
+Our mission goes beyond being a product. We are a strategic ally that transforms data culture in organizations, promoting more agile, informed, and collaborative decision-making.</p>
+</li>
+<li>
+<p><strong>Technological Inclusion</strong><br>
+We design solutions considering diversity. Our tools are conceived to be usable by professionals with different levels of technical expertise, ages, roles, and business contexts.</p>
+</li>
+<li>
+<p><strong>Customer Commitment</strong><br>
+Each customer is not just a user, but a partner in our mission. We commit to constantly listening, adapting, and personalizing our platform to meet the unique needs of each organization.</p>
+</li>
+</ol>
+<hr>
+<h2>Market Analysis</h2>
+<h3>Market Research</h3>
+<h4>Primary Decision-Makers</h4>
+<p><strong>Characteristics:</strong></p>
+<ul>
+<li>CIOs and CTOs (Chief Information Officers and Chief Technology Officers): Professionals responsible for technological strategy and the implementation of systems that align technology with business objectives.</li>
+<li>IT Managers: Oversee daily operations of information systems, ensuring efficiency and security.</li>
+<li>Operations Directors: Focus on optimizing operational processes, where technology plays a crucial role in enhancing efficiency.</li>
+<li>SME General Managers: Leaders with a comprehensive view of the business, interested in technological solutions that boost competitiveness and efficiency.</li>
+</ul>
+<p><strong>Profile:</strong></p>
+<ul>
+<li>Professionals aged between 35 and 55, with extensive experience and responsibility in making technological decisions that directly impact the company's efficiency and competitiveness.</li>
+</ul>
+<p><strong>Motivations:</strong></p>
+<ul>
+<li>Resource optimization.</li>
+<li>Cost reduction.</li>
+<li>Improvement of operational efficiency.</li>
+<li>Implementation of innovative solutions that add value.</li>
+</ul>
+<h4>End Users</h4>
+<p><strong>Profiles:</strong></p>
+<ul>
+<li>Marketing Teams: Need to analyze market data and consumer behavior to design effective strategies.</li>
+<li>Financial Departments: Require access to accurate data for financial reporting and profitability analysis.</li>
+<li>Sales Teams: Seek information on sales trends, product performance, and customer behavior.</li>
+<li>Human Resources: Manage data related to personnel, performance evaluations, and training needs.</li>
+<li>Logistics and Inventory Areas: Need real-time data to efficiently manage supply chains and inventory.</li>
+</ul>
+<p><strong>Common Characteristics:</strong></p>
+<ul>
+<li>Need for data access without requiring advanced technical knowledge.</li>
+<li>Seeking autonomy in information management.</li>
+<li>Require quick insights for informed decision-making.</li>
+</ul>
+<h4>Potential Markets</h4>
+<p><strong>Priority Sectors:</strong></p>
+<ul>
+<li>Retail: The adoption of digital technologies in this sector has been significant, aiming to improve customer experience and optimize operations.</li>
+<li>Manufacturing: Digital transformation in manufacturing focuses on automation and process efficiency.</li>
+<li>Services: Service companies seek technological solutions that allow them to offer added value to their customers and improve operational efficiency.</li>
+</ul>
+<p><strong>Employee Range:</strong></p>
+<ul>
+<li>Companies with between 20 and 250 employees, representing a significant portion of SMEs in Colombia and Latin America.</li>
+</ul>
+<p><strong>Initial Geographic Focus:</strong></p>
+<ul>
+<li>Colombia, with projection towards Latin America. It is relevant to note that, according to data from the Economic Commission for Latin America and the Caribbean (ECLAC), the adoption of digital technologies in the region in 2024 has been increasing, representing an opportunity for the implementation of solutions like LangSQL.</li>
+</ul>
+<h3>Market Segmentation - Target Customers</h3>
+<h4>Strategy</h4>
+<p>After careful analysis of potential market segments, LangSQL has identified the retail sector as the primary focus for initial market entry. While our solution can provide value across multiple industries, a targeted approach in retail will allow us to maximize impact and refine our product offering before expanding to other sectors.</p>
+<h4>Rationale for Retail Focus</h4>
+<ol>
+<li>
+<p><strong>Inventory Management as an Ideal Entry Point</strong><br>
+Retail businesses rely heavily on inventory data for day-to-day operations. This presents an ideal entry point for LangSQL for several reasons:</p>
+<ul>
+<li>Critical Business Function: Inventory management directly impacts profitability, customer satisfaction, and operational efficiency</li>
+<li>Data-Intensive Process: Retailers typically maintain large, complex inventory databases that are updated frequently</li>
+<li>Technical Barrier Existence: Many retail employees who need inventory data lack SQL knowledge, creating exactly the pain point LangSQL addresses</li>
+<li>Clear ROI Measurement: Improvements in inventory management yield quantifiable financial benefits through reduced stockouts, optimized carrying costs, and decreased obsolescence</li>
+</ul>
+</li>
+<li>
+<p><strong>High Value Generation</strong><br>
+The retail sector stands to gain exceptional value from LangSQL's capabilities:</p>
+<ul>
+<li>Demand Forecasting: Store managers and purchasing teams can query historical sales data to predict future demand without relying on technical staff</li>
+<li>Margin Analysis: Financial teams can explore pricing strategies and product profitability across store locations independently</li>
+<li>Cross-Selling Opportunities: Marketing teams can identify product affinities and purchasing patterns without specialized analysis skills</li>
+<li>Seasonal Planning: Operations teams can analyze yearly patterns to optimize staffing and inventory levels with self-service data access</li>
+</ul>
+</li>
+<li>
+<p><strong>Product Development Benefits</strong><br>
+Focusing on retail inventory use cases provides significant advantages for initial product development:</p>
+<ul>
+<li>Well-Defined Schema: Retail inventory databases typically follow standard structures, allowing us to optimize our NL-to-SQL conversion for common query patterns</li>
+<li>Rich Test Environment: The diversity of inventory queries provides an excellent training ground for our AI capabilities</li>
+<li>Measurable Success Metrics: Inventory management offers clear KPIs to demonstrate product effectiveness (inventory turns, stockout reduction, etc.)</li>
+<li>Scalable Use Cases: Solutions developed for inventory can be gradually expanded to other retail functions like customer analytics, marketing, and finance</li>
+</ul>
+</li>
+</ol>
+<h4>Primary Decision-Makers</h4>
+<ul>
+<li>Retail Operations Directors: Particularly concerned with inventory efficiency and store performance metrics</li>
+<li>IT Managers in Retail Organizations: Often managing legacy systems with valuable data that is difficult to access</li>
+<li>Retail SME General Managers: Typically lacking dedicated data teams while still needing data-driven insights</li>
+</ul>
+<p>These professionals (35-55 years old) typically face growing pressure to digitally transform their businesses while managing limited technical resources and tight margins.</p>
+<h4>End Users in Retail</h4>
+<ul>
+<li>Store Managers: Need inventory insights for day-to-day operations</li>
+<li>Purchasing Teams: Require historical sales data to inform buying decisions</li>
+<li>Category Managers: Need product performance data across locations and time periods</li>
+<li>Marketing Teams: Seek customer purchasing pattern insights</li>
+<li>Financial Analysts: Need margin and performance data across product categories</li>
+</ul>
+<p>The common thread among these users is their need for timely data access without technical SQL knowledge, coupled with the autonomy to explore data as business questions arise.</p>
+<h3>Competitive Analysis</h3>
+<h4>Competitors</h4>
+<p><strong>Queryx</strong></p>
+<ul>
+<li>Strengths: Conversion of text to SQL, facilitating the generation of queries without the need to write SQL code manually.</li>
+<li>Limitations: Although it simplifies query creation, it may require some technical knowledge for effective implementation.</li>
+</ul>
+<p><strong>Text2SQL.ai</strong></p>
+<ul>
+<li>Strengths: Natural language processing that allows users to write queries in everyday language, which are translated into SQL.</li>
+<li>Limitations: Focused solely on query translation, without offering a comprehensive data management solution.</li>
+</ul>
+<p><strong>AWS Q Solutions</strong></p>
+<ul>
+<li>Strengths: Robust and scalable infrastructure, with a wide range of cloud services that support various business needs.</li>
+<li>Limitations: Complex implementation that may require specialized personnel, high costs, and cloud dependency, which can be a disadvantage for companies that prefer on-premise solutions.</li>
+</ul>
+<h4>LangSQL Competitive Advantages</h4>
+<ol>
+<li>Cloud infrastructure independence</li>
+<li>Comprehensive data management suite</li>
+<li>Truly intuitive interface</li>
+<li>Flexible pricing model</li>
+<li>Focus on data democratization</li>
+</ol>
+<hr>
+<h2>Product - LangSQL</h2>
+<h3>Description</h3>
+<p>LangSQL represents a technological revolution in democratizing enterprise data access. Our SaaS solution emerges from the critical need to eliminate barriers that have traditionally limited information access and understanding within organizations.</p>
+<p>The platform is an innovative response to contemporary data management challenges in small and medium-sized enterprises, where limited technical knowledge has historically restricted data-driven decision-making. Through an intuitive interface and artificial intelligence technologies, LangSQL transforms the complex management of relational databases into an accessible and transparent experience.</p>
+<p>LangSQL offers a comprehensive technological suite designed to revolutionize interaction with relational databases:</p>
+<h4>1. Synthetic Data Generation</h4>
+<ul>
+<li>Automated creation of realistic data sets</li>
+<li>Preservation of original database structure and relationships</li>
+<li>Compliance with privacy and confidentiality standards</li>
+<li>Useful for testing, training, and system development</li>
+</ul>
+<h4>2. Natural Language Queries</h4>
+<ul>
+<li>Intelligent conversion of everyday language to precise SQL queries (Also auto-execution)</li>
+<li>Ability to handle complex and contextual queries</li>
+<li>Support for multiple languages (Spanish and English)</li>
+</ul>
+<h4>3. Report Generation</h4>
+<ul>
+<li>Automated creation of reports</li>
+<li>Intuitive and configurable visualizations</li>
+<li>Export in multiple formats (PDF, Excel, CSV)</li>
+<li>Integrated predictive and comparative analysis</li>
+</ul>
+<h4>4. Alert System</h4>
+<ul>
+<li>Monitoring of key indicators</li>
+<li>Flexible threshold and condition configuration</li>
+<li>Notifications (email and web app)</li>
+</ul>
+<h3>Differential Value Proposition</h3>
+<ul>
+<li>Elimination of technical barriers to data access</li>
+<li>Democratization of organizational knowledge</li>
+<li>Simplification of data query and analysis processes</li>
+<li>Enabling data-driven decision-making across all organizational levels</li>
+<li>Data management solution integrated with reports and alerts, all in one.</li>
+</ul>
+<h3>LangSQL Product Lifecycle</h3>
+<p>The LangSQL product lifecycle follows a structured path that allows customers to experience the value of data democratization while gradually increasing their commitment and usage of the platform. Below is a detailed description of this journey:</p>
+<h4>1. Discovery &amp; Initial Contact</h4>
+<p>Potential customers discover LangSQL through:</p>
+<ul>
+<li>Our website</li>
+<li>Digital marketing campaigns</li>
+<li>Industry referrals</li>
+<li>Technology events and webinars</li>
+</ul>
+<h4>2. Free Tier Registration</h4>
+<p><strong>Registration Process:</strong></p>
+<ul>
+<li>Users complete a simple sign-up form on the LangSQL website</li>
+<li>Account creation requires minimal information (name, email, organization)</li>
+<li>Immediate access to the Free Tier environment</li>
+</ul>
+<p><strong>Free Tier Capabilities:</strong></p>
+<ul>
+<li>Limited but meaningful functionality to demonstrate core value</li>
+<li>Access to synthetic data generation tools</li>
+<li>Ability to create a test database environment</li>
+<li>Basic natural language query capabilities (limited to 50 queries per month)</li>
+<li>Sample dashboards and report templates</li>
+</ul>
+<h4>3. Proof of Concept Phase</h4>
+<p><strong>Synthetic Data Testing:</strong></p>
+<ul>
+<li>Users can generate realistic synthetic datasets that mirror their actual database structures</li>
+<li>Testing natural language queries against generated data</li>
+<li>Validating SQL conversion accuracy and result presentation</li>
+<li>Exploring basic visualization capabilities</li>
+</ul>
+<p><strong>Value Confirmation:</strong></p>
+<ul>
+<li>Users verify that LangSQL correctly interprets their natural language questions</li>
+<li>Experience the time-saving benefits of database access without SQL knowledge</li>
+<li>See preliminary examples of insights they could gain from their actual data</li>
+</ul>
+<h4>4. Real Database Connection</h4>
+<p><strong>Secure Integration Process:</strong></p>
+<ul>
+<li>Step-by-step guided connection to their actual database systems</li>
+<li>Multiple connection options (direct, VPN, secure API)</li>
+<li>Database schema analysis and optimization</li>
+<li>Security validation and permission setting</li>
+</ul>
+<p><strong>Initial Real Data Exploration:</strong></p>
+<ul>
+<li>First natural language queries against their actual business data</li>
+<li>Discovery of immediate insights previously inaccessible to non-technical users</li>
+</ul>
+<h4>5. Plan Selection &amp; Upgrade</h4>
+<p><strong>Subscription Options:</strong></p>
+<p><strong>Basic Plan</strong></p>
+<ul>
+<li>Ideal for small teams (up to 5 users)</li>
+<li>Monthly query limit of 500</li>
+<li>Standard report templates</li>
+<li>Email support</li>
+</ul>
+<p><strong>Professional Plan</strong></p>
+<ul>
+<li>Designed for medium-sized organizations (up to 25 users)</li>
+<li>Monthly query limit of 2,500</li>
+<li>Custom report creation</li>
+<li>Alert system with basic configuration</li>
+<li>Priority support with 24-hour response time</li>
+</ul>
+<p><strong>Enterprise Plan</strong></p>
+<ul>
+<li>Advanced solution for larger organizations (unlimited users)</li>
+<li>Unlimited queries</li>
+<li>Full customization capabilities</li>
+<li>Advanced alert system with complex conditions</li>
+<li>White-glove implementation support</li>
+<li>Dedicated account manager</li>
+<li>Custom training sessions</li>
+</ul>
+<hr>
+<h2>Implementation</h2>
+<h3>Resources Overview</h3>
+<p>LangSQL implements a modular monolithic architecture that balances development agility with system maintainability. The system will be deployed on Microsoft Azure to leverage its robust cloud infrastructure, scalability features, and enterprise-grade security.</p>
+<h3>Technology Stack</h3>
+<p><strong>Frontend Application</strong></p>
+<ul>
+<li>Framework: Vue.js for its lightweight, high-performance reactivity system</li>
+<li>State Management: Pinia for predictable state management</li>
+<li>UI Components: Custom component library with responsive design principles</li>
+<li>API Communication: Axios for REST API integration</li>
+</ul>
+<p><strong>Backend Application</strong></p>
+<ul>
+<li>Framework: FastAPI (Python) for high-performance API development with automatic documentation</li>
+<li>Database Connectors: SQLAlchemy for SQL databases integration</li>
+<li>MongoDB Driver: PyMongo for domain data storage and Pydantic for models</li>
+<li>LLM Integration: Langchain framework for orchestrating LLM interactions with Gemini</li>
+</ul>
+<p><strong>Data Storage</strong></p>
+<ul>
+<li>SQL Database: User Relational Database (configurable to connect to client databases)</li>
+<li>Document Database: MongoDB for storing domain-specific data, query history, and user preferences</li>
+<li>LangSQL Storage: Dedicated database for storing system metadata, user configurations, and analytics</li>
+</ul>
+<h3>Communication Flow</h3>
+<p><strong>User Query Processing:</strong></p>
+<ul>
+<li>User inputs natural language query via the Vue.js frontend</li>
+<li>Query is sent to the FastAPI backend via REST API</li>
+<li>Backend preprocesses and contextualizes the query</li>
+</ul>
+<p><strong>Natural Language to SQL Conversion:</strong></p>
+<ul>
+<li>Preprocessed query is sent to the LLM component</li>
+<li>LLM generates SQL</li>
+<li>Conversion process is logged for auditing and improvement</li>
+</ul>
+<p><strong>Database Interaction:</strong></p>
+<ul>
+<li>Validated SQL queries are executed against the target database</li>
+<li>Results are processed and formatted according to user preferences</li>
+</ul>
+<p><strong>Result Visualization:</strong></p>
+<ul>
+<li>The results of the SQL query are sent again the model for deep analysis</li>
+<li>Query results are returned to the frontend</li>
+<li>Frontend renders appropriate visualizations based on data types</li>
+</ul>
+<h3>Schedule</h3>
+<h4>Phase 1: Design and Architecture (Weeks 1-4)</h4>
 
-## Executive Summary
-
-### Business Description
-LangSQL is a SaaS solution that democratizes access to enterprise data, eliminating technical barriers that have traditionally limited information access within organizations. The platform transforms the complex management of relational databases into an accessible experience through an intuitive interface and artificial intelligence technologies,converting natural language to SQL queries allowing small and medium-sized enterprises to make data-driven decisions without requiring advanced technical knowledge.
-
-LangSQL offers automated synthetic data generation that creates realistic data sets while preserving the original structure and complying with privacy standards. It features natural language queries that intelligently convert everyday language to precise SQL queries with multilingual support (Spanish and English). The platform includes automated report generation with intuitive and configurable visualizations that can be exported in multiple formats. Additionally, it provides an alert system for monitoring key indicators with flexible threshold configuration and notifications via email and web.
-
-### Founders - Management Team
-* **Luisa Alvarez:** She is a highly skilled professional with extraordinary ability in data analysis and artificial intelligence. She will be responsible for making strategic data-driven decisions, transforming complex information into actionable insights. She will implement advanced artificial intelligence models to develop innovative business solutions that optimize processes and generate competitive advantages. Her experience in machine learning and predictive analysis will allow her to anticipate market trends and adapt strategies in real time.
-
-* **Juan Gomez:** He is a technology expert with outstanding skills in DevOps and systems architecture. He will be responsible for designing and maintaining a robust infrastructure that ensures the application is scalable and highly available for clients, guaranteeing excellent service even during peak demand. He will implement continuous integration and deployment methodologies so that releases are carried out quickly, effectively, orderly, and transparently for users, minimizing disruptions and maximizing the quality of the final product.
-
-* **Miguel Hoyos:** He is a natural communicator who brilliantly combines technical skills with communication abilities. He will be responsible for delivering convincing business pitches, managing strategic relationships with key sponsors and stakeholders, and leading interaction with new clients and loyalty building with existing ones. His ability to translate complex technical concepts into clear value propositions will strengthen the company's position in the market and facilitate strategic alliances that drive sustained growth.
-
-* **Sebastian Restrepo:** He is an exceptional developer with profound skill in programming and code best practices. He will be responsible for leading the technical development to ensure the application is scalable, secure, and integrable with other systems at the software level. He will implement modular architectures and optimal design patterns that facilitate product maintenance and evolution, ensuring that the code is clean, well-documented, and meets the highest quality standards. His focus on security and performance will guarantee a superior user experience.
-
-### Product
-LangSQL offers automated synthetic data generation that creates realistic data sets while preserving the original structure and complying with privacy standards. It features natural language queries that intelligently convert everyday language to precise SQL queries with multilingual support (Spanish and English). The platform includes automated report generation with intuitive and configurable visualizations that can be exported in multiple formats. Additionally, it provides an alert system for monitoring key indicators with flexible threshold configuration and notifications via email and web.
-
-### Target Market
-The primary decision makers include CIOs, CTOs, IT Managers, Operations Directors, and SME General Managers, typically professionals between 35-55 years old with responsibility for technological decisions. The end users consist of Marketing Teams, Financial Departments, Sales Teams, Human Resources, and Logistics and Inventory Areas who need data access without advanced technical knowledge and seek autonomy in information management. The potential markets focus on Retail, Manufacturing, and Services sectors, businesses with 20-250 employees, with an initial geographic focus on Colombia and plans for Latin American expansion.
-
-### Competition
-Direct competitors include Queryx, which is strong in text to SQL conversion but requires technical knowledge for execution; Text2SQL.ai, which excels at natural language processing but is limited to query translation; and AWS Solutions, which offers robust infrastructure but comes with complex implementation, high costs, and cloud dependency. LangSQL's competitive advantages include cloud infrastructure independence, a comprehensive data management suite, a truly intuitive interface, a flexible pricing model, and a focus on data democratization.
-
-### Objectives
-
-#### Short-Term (1 year)
-* Acquire 10 corporate clients in Colombia by Q4 2026, focusing on retail, manufacturing, and service sectors with companies of 20-250 employees, generating monthly recurring revenue.
-
-* Achieve a customer satisfaction rate of 85% by the end of 2026, through a structured product validation process that includes at least 2 feedback cycles per client.
-
-* Implement 15 priority functional improvements based on user feedback before Q3 2026, documenting the impact of each improvement on key metrics such as response time and natural language to SQL conversion accuracy.
-
-* Document 5 detailed success cases by Q4 2026, demonstrating ROI and impact on client decision-making, with specific metrics such as reduced time in data access and expansion of personnel capable of making data-driven decisions.
-
-* Generate monthly recurring revenue (MRR) by December 2026, with customer retention exceeding 90% and an established average subscription value (ARPU).
-
-
-#### Long-Term (10 years)
-* Position LangSQL among the top 3 data democratization solutions in Latin America by 2035, measured by market share, brand recognition, and comparative evaluations by technology sector analysts.
-
-* Expand the portfolio to 1,200 active clients by 2035, with presence in at least 8 Latin American countries, maintaining a satisfaction rate above 90%.
-
-* Complete international expansion to 3 key geographic regions (North America, Europe, and Asia) by 2035, establishing local offices and adapting the product to the specific needs of each market.
-
-* Develop an integration ecosystem with at least 25 leading enterprise software tools by 2035, creating a documented public API and a technology partner program with at least 15 certified integrations.
-
-* Establish LangSQL as a leading brand in digital transformation for SMEs by 2035, achieving a Net Promoter Score (NPS) above 70, annually publishing an impact report documenting how the platform has transformed decision-making in more than 1,000 organizations.
-
-
-## Business Description
-
-### History and background
-Historically, access to and analysis of business data have been limited by significant technical barriers, creating a "bottleneck" in the democratization of information within organizations. Before LangSQL, companies faced the following challenges and used these approaches:
-
-#### Traditional data access methods
-Historically, access to and analysis of business data have been limited by significant technical barriers, creating a "bottleneck" in the democratization of information within organizations. Before LangSQL, companies faced the following challenges and used these approaches:
-
-**Traditional data access methods**
-1. Dependence on technical specialists
-* Tickets to data analyst teams: Operational areas had to formally request reports or queries, generating delays of days or weeks.
-* High costs: Hiring specialized personnel or external consultants for data extraction and analysis tasks.
-
-2. Tools with high technical barriers
-* Database IDEs: Tools such as SQL Server Management Studio, MySQL Workbench, or pgAdmin required knowledge of SQL and data structures.
-* Visual query interfaces: Although they offered drag-and-drop interfaces, they still demanded understanding of relationships between tables and database concepts.
-* Predefined dashboards: Offered static visualizations that did not allow dynamic exploration or answering emerging questions.
-
-3. Partial solutions with limitations
-* Data visualization tools (Power BI, Tableau, Looker): Required complex initial configuration and technical knowledge for modifications.
-* Excel exports: Generated outdated information silos and version control problems.
-* Scheduled reports: Inflexible to changing needs and ad-hoc queries.
-
-4. Challenges in data culture
-* Intuition-based decision making: Given the difficulty of accessing data, many decisions were made without analytical support.
-* Underutilization of data assets: Organizations with valuable stored data that remained inaccessible to most employees.
-* Limited data literacy: Lack of analytical capability development in non-technical teams.
-
-**Consequences of the traditional model**
-* Extended response times: Prolonged decision cycles, reducing organizational agility.
-* Dependence on intermediaries: Potentially biased or incomplete interpretations.
-* Technical team overload: Analysts dedicated to repetitive, low-value-added tasks.
-* Information inequality: Limited access to crucial information based on technical capabilities, not operational needs.
-* Lost opportunities: Inability to detect trends or react promptly to emerging data.
-
-This historical context demonstrates the critical need for a solution like LangSQL, which removes these technical barriers and democratizes access to business data, radically transforming the way organizations interact with their strategic information.
-
-### Mission
-To democratize business information access by transforming how small and medium-sized enterprises interact with their data. We aim to empower professionals across all areas by eliminating the technical barriers that have historically limited strategic understanding and utilization of information, through an intuitive, accessible, and intelligent platform.
-
-### Vision
-By 2034, become the leading Latin American solution provider for data democratization, globally recognized for our ability to convert complex data into actionable information for any professional, regardless of their technical knowledge. We aspire to be the catalyst that drives digital transformation for small and medium-sized enterprises, enabling them to make strategic decisions with the same effectiveness as large technology corporations.
-
-### Core Values
-1. Knowledge Democratization
-We firmly believe that knowledge should not be a privilege for the few. We work tirelessly to ensure that every organization member can access, understand, and utilize strategic data, regardless of their technical background.
-
-2. Continuous Innovation
-Technology evolves constantly, and we evolve with it. We maintain an unwavering commitment to continuous improvement, research, and development of solutions that simplify interaction with complex data.
-
-3. Transparency
-Clarity is our fundamental philosophy. We provide tools that not only convert data but explain the process, generating trust and understanding in every query and result.
-
-4. Ethical Responsibility
-We protect the integrity of data and our clients' privacy as a sacred principle. Every technological development is grounded in ethical information management principles.
-
-5. Organizational Empowerment
-Our mission goes beyond being a product. We are a strategic ally that transforms data culture in organizations, promoting more agile, informed, and collaborative decision-making.
-
-6. Technological Inclusion
-We design solutions considering diversity. Our tools are conceived to be usable by professionals with different levels of technical expertise, ages, roles, and business contexts.
-
-7. Customer Commitment
-Each customer is not just a user, but a partner in our mission. We commit to constantly listening, adapting, and personalizing our platform to meet the unique needs of each organization.
-
-
-## Market analysis
-
-### Market research
-**Primary Decision-Makers**
-
-_Characteristics:_
-
-* CIOs and CTOs (Chief Information Officers and Chief Technology Officers): Professionals responsible for technological strategy and the implementation of systems that align technology with business objectives.
-
-* IT Managers: Oversee daily operations of information systems, ensuring efficiency and security.
-
-* Operations Directors: Focus on optimizing operational processes, where technology plays a crucial role in enhancing efficiency.
-
-* SME General Managers: Leaders with a comprehensive view of the business, interested in technological solutions that boost competitiveness and efficiency.
-
-_Profile:_
-
-* Professionals aged between 35 and 55, with extensive experience and responsibility in making technological decisions that directly impact the company's efficiency and competitiveness.
-
-_Motivations:_
-
-* Resource optimization.
-
-* Cost reduction.
-
-* Improvement of operational efficiency.
-
-* Implementation of innovative solutions that add value.
-
-**End Users**
-
-_Profiles:_
-
-* Marketing Teams: Need to analyze market data and consumer behavior to design effective strategies.
-
-* Financial Departments: Require access to accurate data for financial reporting and profitability analysis.
-
-* Sales Teams: Seek information on sales trends, product performance, and customer behavior.
-
-* Human Resources: Manage data related to personnel, performance evaluations, and training needs.
-
-* Logistics and Inventory Areas: Need real-time data to efficiently manage supply chains and inventory.
-
-_Common Characteristics:_
-
-* Need for data access without requiring advanced technical knowledge.
-
-* Seeking autonomy in information management.
-
-* Require quick insights for informed decision-making.
-
-**Potential Markets**
-
-_Priority Sectors:_
-
-* Retail: The adoption of digital technologies in this sector has been significant, aiming to improve customer experience and optimize operations.
-
-* Manufacturing: Digital transformation in manufacturing focuses on automation and process efficiency.
-
-* Services: Service companies seek technological solutions that allow them to offer added value to their customers and improve operational efficiency.
-
-_Employee Range:_
-
-* Companies with between 20 and 250 employees, representing a significant portion of SMEs in Colombia and Latin America.
-
-_Initial Geographic Focus:_
-
-Colombia, with projection towards Latin America. It is relevant to note that, according to data from the Economic Commission for Latin America and the Caribbean (ECLAC), the adoption of digital technologies in the region in 2024 has been increasing, representing an opportunity for the implementation of solutions like LangSQL.
-
-### Market segmentation - Target Customers
-
-_**Strategy**_
-
-After careful analysis of potential market segments, LangSQL has identified the retail sector as the primary focus for initial market entry. While our solution can provide value across multiple industries, a targeted approach in retail will allow us to maximize impact and refine our product offering before expanding to other sectors.
-
-_Rationale for Retail Focus_
-
-1. Inventory Management as an Ideal Entry Point
-Retail businesses rely heavily on inventory data for day-to-day operations. This presents an ideal entry point for LangSQL for several reasons:
-
-* Critical Business Function: Inventory management directly impacts profitability, customer satisfaction, and operational efficiency
-* Data-Intensive Process: Retailers typically maintain large, complex inventory databases that are updated frequently
-* Technical Barrier Existence: Many retail employees who need inventory data lack SQL knowledge, creating exactly the pain point LangSQL addresses
-* Clear ROI Measurement: Improvements in inventory management yield quantifiable financial benefits through reduced stockouts, optimized carrying costs, and decreased obsolescence
-
-2. High Value Generation
-The retail sector stands to gain exceptional value from LangSQL's capabilities:
-
-* Demand Forecasting: Store managers and purchasing teams can query historical sales data to predict future demand without relying on technical staff
-* Margin Analysis: Financial teams can explore pricing strategies and product profitability across store locations independently
-* Cross-Selling Opportunities: Marketing teams can identify product affinities and purchasing patterns without specialized analysis skills
-* Seasonal Planning: Operations teams can analyze yearly patterns to optimize staffing and inventory levels with self-service data access
-
-3. Product Development Benefits
-Focusing on retail inventory use cases provides significant advantages for initial product development:
-
-* Well-Defined Schema: Retail inventory databases typically follow standard structures, allowing us to optimize our NL-to-SQL conversion for common query patterns
-* Rich Test Environment: The diversity of inventory queries provides an excellent training ground for our AI capabilities
-* Measurable Success Metrics: Inventory management offers clear KPIs to demonstrate product effectiveness (inventory turns, stockout reduction, etc.)
-* Scalable Use Cases: Solutions developed for inventory can be gradually expanded to other retail functions like customer analytics, marketing, and finance
-
-_**Primary Decision-Makers**_
-
-* Retail Operations Directors: Particularly concerned with inventory efficiency and store performance metrics
-* IT Managers in Retail Organizations: Often managing legacy systems with valuable data that is difficult to access
-* Retail SME General Managers: Typically lacking dedicated data teams while still needing data-driven insights
-
-These professionals (35-55 years old) typically face growing pressure to digitally transform their businesses while managing limited technical resources and tight margins.
-
-_**End Users in Retail**_
-
-* Store Managers: Need inventory insights for day-to-day operations
-* Purchasing Teams: Require historical sales data to inform buying decisions
-* Category Managers: Need product performance data across locations and time periods
-* Marketing Teams: Seek customer purchasing pattern insights
-* Financial Analysts: Need margin and performance data across product categories
-
-The common thread among these users is their need for timely data access without technical SQL knowledge, coupled with the autonomy to explore data as business questions arise.
- 
-### Competitive Analysis
-_**Competitors**_
-
-**Queryx**
-
-Strengths: Conversion of text to SQL, facilitating the generation of queries without the need to write SQL code manually.
-
-Limitations: Although it simplifies query creation, it may require some technical knowledge for effective implementation.
-
-**Text2SQL.ai**
-
-Strengths: Natural language processing that allows users to write queries in everyday language, which are translated into SQL.
-
-Limitations: Focused solely on query translation, without offering a comprehensive data management solution.
-
-**AWS Q Solutions**
-
-Strengths: Robust and scalable infrastructure, with a wide range of cloud services that support various business needs.
-
-Limitations: Complex implementation that may require specialized personnel, high costs, and cloud dependency, which can be a disadvantage for companies that prefer on-premise solutions.
-
-**LangSQL Competitive Advantages**
-1. Cloud infrastructure independence
-2. Comprehensive data management suite
-3. Truly intuitive interface
-4. Flexible pricing model
-5. Focus on data democratization
-
-## Product - LangSQL
-
-### Description 
-LangSQL represents a technological revolution in democratizing enterprise data access. Our SaaS solution emerges from the critical need to eliminate barriers that have traditionally limited information access and understanding within organizations.
-The platform is an innovative response to contemporary data management challenges in small and medium-sized enterprises, where limited technical knowledge has historically restricted data-driven decision-making. Through an intuitive interface and artificial intelligence technologies, LangSQL transforms the complex management of relational databases into an accessible and transparent experience.
-
-LangSQL offers a comprehensive technological suite designed to revolutionize interaction with relational databases:
-
-_**1. Synthetic Data Generation**_
-* Automated creation of realistic data sets
-* Preservation of original database structure and relationships
-* Compliance with privacy and confidentiality standards
-* Useful for testing, training, and system development
-**_2. Natural Language Queries_**
-* Intelligent conversion of everyday language to precise SQL queries (Also auto-execution)
-* Ability to handle complex and contextual queries
-* Support for multiple languages (Spanish and English)
-_**3. Report Generation**_
-* Automated creation of reports
-* Intuitive and configurable visualizations
-* Export in multiple formats (PDF, Excel, CSV)
-* Integrated predictive and comparative analysis
-**_4. Alert System_**
-* Monitoring of key indicators
-* Flexible threshold and condition configuration
-* Notifications (email and web app)
-
-
-### Differential Value Proposition
-* Elimination of technical barriers to data access
-* Democratization of organizational knowledge
-* Simplification of data query and analysis processes
-* Enabling data-driven decision-making across all organizational levels
-* Data management solution integrated with reports and alerts, all in one.
-
-### LangSQL Product Lifecycle
-The LangSQL product lifecycle follows a structured path that allows customers to experience the value of data democratization while gradually increasing their commitment and usage of the platform. Below is a detailed description of this journey:
-
-1. Discovery & Initial Contact
-Potential customers discover LangSQL through:
-
-* Our website
-* Digital marketing campaigns
-* Industry referrals
-* Technology events and webinars
-
-2. Free Tier Registration
-Registration Process:
-
-* Users complete a simple sign-up form on the LangSQL website
-* Account creation requires minimal information (name, email, organization)
-* Immediate access to the Free Tier environment
-
-Free Tier Capabilities:
-
-* Limited but meaningful functionality to demonstrate core value
-* Access to synthetic data generation tools
-* Ability to create a test database environment
-* Basic natural language query capabilities (limited to 50 queries per month)
-* Sample dashboards and report templates
-
-3. Proof of Concept Phase
-Synthetic Data Testing:
-
-* Users can generate realistic synthetic datasets that mirror their actual database structures
-* Testing natural language queries against generated data
-* Validating SQL conversion accuracy and result presentation
-* Exploring basic visualization capabilities
-
-Value Confirmation:
-
-* Users verify that LangSQL correctly interprets their natural language questions
-* Experience the time-saving benefits of database access without SQL knowledge
-* See preliminary examples of insights they could gain from their actual data
-
-4. Real Database Connection
-Secure Integration Process:
-
-* Step-by-step guided connection to their actual database systems
-* Multiple connection options (direct, VPN, secure API)
-* Database schema analysis and optimization
-* Security validation and permission setting
-
-Initial Real Data Exploration:
-
-* First natural language queries against their actual business data
-* Discovery of immediate insights previously inaccessible to non-technical users
-
-5. Plan Selection & Upgrade
-Subscription Options:
-
-Basic Plan
-
-* Ideal for small teams (up to 5 users)
-* Monthly query limit of 500
-* Standard report templates
-* Email support
-
-
-Professional Plan
-
-* Designed for medium-sized organizations (up to 25 users)
-* Monthly query limit of 2,500
-* Custom report creation
-* Alert system with basic configuration
-* Priority support with 24-hour response time
-
-
-Enterprise Plan
-
-* Advanced solution for larger organizations (unlimited users)
-* Unlimited queries
-* Full customization capabilities
-* Advanced alert system with complex conditions
-* White-glove implementation support
-* Dedicated account manager
-* Custom training sessions
-
-
-## Implementation
-### Resources Overview
-LangSQL implements a modular monolithic architecture that balances development agility with system maintainability. The system will be deployed on Microsoft Azure to leverage its robust cloud infrastructure, scalability features, and enterprise-grade security.
-
-### Technology Stack
-**Frontend Application**
-* Framework: Vue.js for its lightweight, high-performance reactivity system
-* State Management: Pinia for predictable state management
-* UI Components: Custom component library with responsive design principles
-* API Communication: Axios for REST API integration
-
-**Backend Application**
-* Framework: FastAPI (Python) for high-performance API development with automatic documentation
-* Database Connectors: SQLAlchemy for SQL databases integration
-* MongoDB Driver: PyMongo for domain data storage and Pydantic for models
-* LLM Integration: Langchain framework for orchestrating LLM interactions with Gemini
-
-**Data Storage**
-* SQL Database: User Relational Database (configurable to connect to client databases)
-* Document Database: MongoDB for storing domain-specific data, query history, and user preferences
-* LangSQL Storage: Dedicated database for storing system metadata, user configurations, and analytics
-
-### Communication Flow
-User Query Processing:
-* User inputs natural language query via the Vue.js frontend
-* Query is sent to the FastAPI backend via REST API
-* Backend preprocesses and contextualizes the query
-
-Natural Language to SQL Conversion:
-* Preprocessed query is sent to the LLM component
-* LLM generates SQL 
-* Conversion process is logged for auditing and improvement
-
-Database Interaction:
-* Validated SQL queries are executed against the target database
-* Results are processed and formatted according to user preferences
-
-Result Visualization:
-* The results of the SQL query are sent again the model for deep analysis
-* Query results are returned to the frontend
-* Frontend renders appropriate visualizations based on data types
-
-### Schedule
-<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 1: Design and Architecture (Weeks 1-4)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Week | Focus | Activities
 -- | -- | --
 Week 1 | MVP Definition | - Prioritization of essential features<br>- Scope definition<br>- Establishment of success criteria
@@ -435,154 +450,123 @@ Week 2 | System Architecture | - Technical architecture design<br>- Technology s
 Week 3 | Prototyping | - UI wireframe creation<br>- User flow design<br>- Technical concept validation
 Week 4 | Technical Planning | - Detailed backlog creation<br>- Task estimation<br>- Development environment setup
 
-</pre>
 
-<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 2: Core Development (Weeks 5-8)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Week | Focus | Activities
--- | -- | --
-Week 5 | Basic Infrastructure | - Environment configuration<br>- Basic CI/CD implementation<br>- Repository and branch setup
-Week 6 | NL to SQL Conversion | - LLM integration<br>- Natural language processing implementation<br>- SQL conversion prompt development
-Week 7 | Database Connectivity | - Development of main database connectors<br>- Schema discovery implementation
-Week 8 | Synthetic Data Generator | - Data generation engine development<br>- Relationship preservation implementation<br>- Usability test
-
-</pre>
-
-<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 3: Alerts, Reports and Authentication (Weeks 9-12)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Week | Focus | Activities
--- | -- | --
-Week 9 | Alert System | - Monitoring development<br>- Threshold configuration implementation<br>- Basic notification system creation
-Week 10 | Reporting System | - Basic report template development<br>- Export functionality creation
-Week 11 | Authentication System | - User authentication implementation
-Week 12 | UI/UX Refinement | - User interface improvements<br>- Identified bug fixes<br>- Performance optimization
-
-</pre>
-<h3 class="text-lg font-bold text-text-200 mt-1 -mb-1.5" level="3">Phase 4: Testing and Deployment (Weeks 13-16)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Week | Focus | Activities
--- | -- | --
-Week 13 | System Testing | - Integration testing<br>- Performance testing<br>- Basic security testing
-Week 14 | Documentation and Preparation | - Technical documentation creation<br>- User guide development<br>- Training material preparation
-Week 15 | Pre-production Deployment | - Pre-production environment configuration<br>- Deployment testing<br>- Identified issue resolution
-Week 16 | MVP Launch | - Production deployment
-
-</pre>
-
-### Milestones
- 
-<h2 class="text-xl font-bold text-text-200 mt-1 -mb-0.5" level="2">Key MVP Milestones</h2>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Milestone | Target Date | Success Criteria
--- | -- | --
-M1: Design Completion | End of Week 4 | - Documented architecture<br>- Approved prototypes<br>- Prioritized backlog
-M2: Core Functionality | End of Week 8 | - Functional NL to SQL conversion<br>- Operational DB connectors<br>- Working synthetic data generator
-M3: Complementary Features | End of Week 12 | - Operational alert system<br>- Basic reports implemented<br>- Working authentication
-M4: MVP Launched | End of Week 16 | - Deployed application<br>- Complete documentation<br>- Stable system in production
-
-</pre>
-
-## Risk and Contingency Analysis
-### Risk Categorization
-
-1. Technological Risks
-a) Natural Language to SQL Conversion Failures
-Probability: High
-Potential Impact: Critical
-Description: Errors in query translation generating incorrect or unintended results
-
-Contingency Strategies:
-* Development of a multi-level query validation system
-* Implementation of a pre-execution confirmation mechanism
-* Creation of a detailed query logging system for auditing
-* Establishment of a technical support team for immediate resolution
-
-b) Database Integration Challenges
-Probability: Medium
-Potential Impact: High
-Description: Difficulties connecting with different relational database systems
-
-Contingency Strategies:
-* Development of universal connectors for major database engines
-* Establishing partnerships with database providers
-* Development of a schema migration and adaptation system
-* Specialized team for integration problem resolution
-
-
-2. Security Risks
-a) Security Vulnerabilities
-Probability: Medium
-Potential Impact: Critical
-Description: Potential security breaches exposing sensitive customer data
-
-Contingency Strategies:
-* Implementation of multi-layered security protocols
-* Quarterly security audits
-* State-of-the-art encryption system
-* Rapid incident response plan
-* Hiring of specialized cybersecurity team
-
-b) Data Protection Regulatory Compliance
-Probability: Medium
-Potential Impact: High
-Description: Risk of non-compliance with data protection regulations
-
-Contingency Strategies:
-* Development of an adaptable legal compliance framework
-* Specialized legal consulting on data protection
-* Data anonymization system
-* Continuous update of privacy policies
-* User-controlled data consent and control mechanisms
-
-3. Market Risks
-a) Limited Adoption
-Probability: Medium
-Potential Impact: High
-Description: Difficulty in customers understanding and adopting the solution
-
-Contingency Strategies:
-* Intensive training and onboarding program
-* Development of multimedia educational materials
-* Implementation of a free trial period
-* Ambassador and success case program
-* Gradual implementation model
-* Personalized technical support
-
-b) Disruptive Competition
-Probability: Medium
-Potential Impact: Medium
-Description: Emergence of technologically more advanced solutions
-
-Contingency Strategies:
-* Continuous investment in research and development
-* Open innovation model
-* Platform adaptation flexibility
-* Continuous improvement program based on feedback
-* Development of differentiating features
-* Strategic collaborations with research centers
-
-4. Operational Risks
-a) Infrastructure Scalability
-Probability: Medium
-Potential Impact: High
-Description: Limitations in growth and processing capacity
-
-Contingency Strategies:
-* Cloud infrastructure with auto-scaling capability
-* Real-time performance monitoring
-* Infrastructure expansion plan
-* Computational resource reserve
-
-b) Key Resource Dependency
-Probability: Low
-Potential Impact: High
-Description: Risk associated with dependence on specialized human resources
-Contingency Strategies:
-
-* Internal talent development program
-* Comprehensive process documentation
-* Succession plans
-* Shared knowledge culture
-* University collaborations
-* Technology talent attraction program
-
+<hr>
+<h2>Risk and Contingency Analysis</h2>
+<h3>Risk Categorization</h3>
+<h4>1. Technological Risks</h4>
+<p><strong>a) Natural Language to SQL Conversion Failures</strong></p>
+<ul>
+<li>Probability: High</li>
+<li>Potential Impact: Critical</li>
+<li>Description: Errors in query translation generating incorrect or unintended results</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Development of a multi-level query validation system</li>
+<li>Implementation of a pre-execution confirmation mechanism</li>
+<li>Creation of a detailed query logging system for auditing</li>
+<li>Establishment of a technical support team for immediate resolution</li>
+</ul>
+<p><strong>b) Database Integration Challenges</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: High</li>
+<li>Description: Difficulties connecting with different relational database systems</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Development of universal connectors for major database engines</li>
+<li>Establishing partnerships with database providers</li>
+<li>Development of a schema migration and adaptation system</li>
+<li>Specialized team for integration problem resolution</li>
+</ul>
+<h4>2. Security Risks</h4>
+<p><strong>a) Security Vulnerabilities</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: Critical</li>
+<li>Description: Potential security breaches exposing sensitive customer data</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Implementation of multi-layered security protocols</li>
+<li>Quarterly security audits</li>
+<li>State-of-the-art encryption system</li>
+<li>Rapid incident response plan</li>
+<li>Hiring of specialized cybersecurity team</li>
+</ul>
+<p><strong>b) Data Protection Regulatory Compliance</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: High</li>
+<li>Description: Risk of non-compliance with data protection regulations</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Development of an adaptable legal compliance framework</li>
+<li>Specialized legal consulting on data protection</li>
+<li>Data anonymization system</li>
+<li>Continuous update of privacy policies</li>
+<li>User-controlled data consent and control mechanisms</li>
+</ul>
+<h4>3. Market Risks</h4>
+<p><strong>a) Limited Adoption</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: High</li>
+<li>Description: Difficulty in customers understanding and adopting the solution</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Intensive training and onboarding program</li>
+<li>Development of multimedia educational materials</li>
+<li>Implementation of a free trial period</li>
+<li>Ambassador and success case program</li>
+<li>Gradual implementation model</li>
+<li>Personalized technical support</li>
+</ul>
+<p><strong>b) Disruptive Competition</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: Medium</li>
+<li>Description: Emergence of technologically more advanced solutions</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Continuous investment in research and development</li>
+<li>Open innovation model</li>
+<li>Platform adaptation flexibility</li>
+<li>Continuous improvement program based on feedback</li>
+<li>Development of differentiating features</li>
+<li>Strategic collaborations with research centers</li>
+</ul>
+<h4>4. Operational Risks</h4>
+<p><strong>a) Infrastructure Scalability</strong></p>
+<ul>
+<li>Probability: Medium</li>
+<li>Potential Impact: High</li>
+<li>Description: Limitations in growth and processing capacity</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Cloud infrastructure with auto-scaling capability</li>
+<li>Real-time performance monitoring</li>
+<li>Infrastructure expansion plan</li>
+<li>Computational resource reserve</li>
+</ul>
+<p><strong>b) Key Resource Dependency</strong></p>
+<ul>
+<li>Probability: Low</li>
+<li>Potential Impact: High</li>
+<li>Description: Risk associated with dependence on specialized human resources</li>
+</ul>
+<p>Contingency Strategies:</p>
+<ul>
+<li>Internal talent development program</li>
+<li>Comprehensive process documentation</li>
+<li>Succession plans</li>
+<li>Shared knowledge culture</li>
+<li>University collaborations</li>
+<li>Technology talent attraction program</li>
+</ul></body></html>
