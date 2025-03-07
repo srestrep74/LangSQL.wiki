@@ -463,9 +463,9 @@ Week 8 | Synthetic Data Generator | - Data generation engine development<br>- Re
 
 Week | Focus | Activities
 -- | -- | --
-Week 9 | Alert System | - Monitoring framework development<br>- Threshold configuration implementation<br>- Basic notification system creation
-Week 10 | Reporting System | - Basic report template development<br>- Generation mechanism implementation<br>- Export functionality creation
-Week 11 | Authentication System | - User authentication implementation<br>- Permission management development<br>- Azure AD integration
+Week 9 | Alert System | - Monitoring development<br>- Threshold configuration implementation<br>- Basic notification system creation
+Week 10 | Reporting System | - Basic report template development<br>- Export functionality creation
+Week 11 | Authentication System | - User authentication implementation<br>- Permission management development
 Week 12 | UI/UX Refinement | - User interface improvements<br>- Identified bug fixes<br>- Performance optimization
 
 <h4>Phase 4: Testing and Deployment (Weeks 13-16)</h4>
