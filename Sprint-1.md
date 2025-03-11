@@ -613,10 +613,30 @@ _"As an inventory manager, I want to generate synthetic data for the configured 
 
 ### Associated Tests 
 - `test_generate_synthetic_data_endpoint`
+
   This test is designed to verify that the `/api/text-to-sql/generate_synthetic_data` endpoint functions correctly without the need to run 
   the server or make a real request. This is achieved using `unittest.mock.patch`, which allows us to simulate the `generate_synthetic_data` 
   function from `SyntheticDataModelService`.
+  
+  - **Strategy:**
+    **Simulating an HTTP Request:** client.post() is used to send a natural language query and validate the response.
+
+    **Validation of HTTP Response:** It ensures that the status code is 200.
+
+    **Validation of Response Structure:** It checks that the response contains the status: "success" and that the returned data has the 
+    correct structure (header, sql_results).
+
+    **Verification of Results Format:** It confirms that results is a dictionary and contains the expected keys.
+
+  - **Benefits:**
+    It verifies the proper integration of the endpoint without relying on an LLM in real-time.
+
+    Ensures that the response meets the expected format before being integrated with the front end or other systems.
+
+    Helps identify errors in SQL query generation and response structuring.
+
 - `test_generate_synthetic_data_service`
+
   This test is designed to validate the functionality of the `generate_synthetic_data` method within the `SyntheticDataModelService` class, 
   ensuring that it generates valid SQL `INSERT` statements based on the provided schema.
 
