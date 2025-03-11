@@ -770,5 +770,9 @@ _"As an inventory administrator, I want to configure alerts based on different p
   <li><strong>Compatibility with Our Development Cycle</strong>: Aligns with our planned release process and efficiently supports both new feature development and existing code maintenance.</li>
   <li><strong>Integration with Agile Methodologies</strong>: The unified branch structure with US identifiers facilitates tracking work associated with each user story, regardless of task type.</li>
 </ol>
+
+# Evidences
+[Evidences](https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO)
+
 </body></html>
 
