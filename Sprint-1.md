@@ -857,3 +857,6 @@ _"As a user, I want to interact with a chat interface to send queries and receiv
 
 </body></html>
 
+# Coding Rules
+For more detailed development rules and guidelines, refer to the [Development Rules](https://github.com/srestrep74/LangSQL/wiki/Development-Rules) page on the wiki.
+
