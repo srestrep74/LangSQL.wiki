@@ -852,11 +852,11 @@ _"As a user, I want to interact with a chat interface to send queries and receiv
   <li><strong>Integration with Agile Methodologies</strong>: The unified branch structure with US identifiers facilitates tracking work associated with each user story, regardless of task type.</li>
 </ol>
 
+# Coding Rules
+For more detailed development rules and guidelines, refer to the [Development Rules](https://github.com/srestrep74/LangSQL/wiki/Development-Rules) page on the wiki.
+
 # Evidences
 [Evidences](https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO)
 
 </body></html>
-
-# Coding Rules
-For more detailed development rules and guidelines, refer to the [Development Rules](https://github.com/srestrep74/LangSQL/wiki/Development-Rules) page on the wiki.
 
