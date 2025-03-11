@@ -604,4 +604,87 @@ M4: MVP Launched | End of Week 16 | - Deployed application<br>- Complete documen
 <li>Shared knowledge culture</li>
 <li>University collaborations</li>
 <li>Technology talent attraction program</li>
-</ul></body></html>
+</ul>
+
+<h1>Branching Strategy: GitFlow</h1>
+
+<h2>Strategy Description</h2>
+
+<p>GitFlow is a Git branching model designed to facilitate collaborative development in software projects. Our implementation of GitFlow comprises the following main branches:</p>
+
+<ol>
+  <li><strong><code>main</code></strong>: Branch containing stable production code. Each commit in this branch represents a new product version.</li>
+  <li><strong><code>develop</code></strong>: Main development branch where new features are integrated. Always reflects the most recent state of the next release.</li>
+</ol>
+
+<h2>Support Branches</h2>
+
+<p>Following specific naming conventions to facilitate understanding the purpose of each branch, all associated with a user story (US):</p>
+
+<ul>
+  <li><strong><code>feature/US-[ID]-[description]</code></strong>: For additions or relevant changes to API or UI
+    <ul>
+      <li>Example: <code>feature/US-10-alert_configuration</code></li>
+    </ul>
+  </li>
+  <li><strong><code>fix/US-[ID]-[description]</code></strong>: For bug fixes in API or UI related to previous features
+    <ul>
+      <li>Example: <code>fix/US-15-fix_alert_validation</code></li>
+    </ul>
+  </li>
+  <li><strong><code>refactor/US-[ID]-[description]</code></strong>: For code rewriting or restructuring without changing behavior
+    <ul>
+      <li>Example: <code>refactor/US-05-optimize_alert_module</code></li>
+    </ul>
+  </li>
+  <li><strong><code>release/[version]</code></strong>: For release preparation
+    <ul>
+      <li>Example: <code>release/v1.2.0</code></li>
+    </ul>
+  </li>
+  <li><strong><code>hotfix/[version]-[description]</code></strong>: For urgent fixes in production
+    <ul>
+      <li>Example: <code>hotfix/v1.1.1-critical_login_fix</code></li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Workflow</h2>
+
+<ol>
+  <li><strong>Feature Development</strong>:
+    <ul>
+      <li>Each new feature is developed in an appropriate branch type (generally <code>feature/US-*</code>)</li>
+      <li>Upon completion, it is integrated back to <code>develop</code> via Pull Request</li>
+    </ul>
+  </li>
+  <li><strong>Release Preparation</strong>:
+    <ul>
+      <li>When <code>develop</code> accumulates enough features for a release, a <code>release/*</code> branch is created</li>
+      <li>Only minor fixes and production preparation are allowed in this branch</li>
+      <li>When finished, it is merged into both <code>main</code> and <code>develop</code></li>
+    </ul>
+  </li>
+  <li><strong>Error Correction</strong>:
+    <ul>
+      <li>For critical errors in production: <code>hotfix/*</code> branches from <code>main</code></li>
+      <li>For non-critical errors: <code>fix/US-*</code> branches from <code>develop</code></li>
+    </ul>
+  </li>
+</ol>
+
+<h2>Justification</h2>
+
+<p>We have selected GitFlow as our branching strategy for the following reasons:</p>
+
+<ol>
+  <li><strong>Team Experience</strong>: All 4 team members have previous experience working with GitFlow, which minimizes the learning curve and reduces errors in branch management.</li>
+  <li><strong>Well-Defined Structure</strong>: GitFlow offers a clear set of rules and conventions that help keep the repository organized, especially important for a team of our size.</li>
+  <li><strong>Improved Traceability</strong>: Our naming convention with type prefix and direct association to user stories (US-ID) in all support branches ensures complete traceability between code and requirements.</li>
+  <li><strong>Support for Parallel Development</strong>: Allows all 4 members to work simultaneously on different features without interfering with each other, maximizing productivity.</li>
+  <li><strong>Robust Version Management</strong>: Facilitates the maintenance of multiple versions in production, with a clear process for implementing hotfixes when necessary.</li>
+  <li><strong>Compatibility with Our Development Cycle</strong>: Aligns with our planned release process and efficiently supports both new feature development and existing code maintenance.</li>
+  <li><strong>Integration with Agile Methodologies</strong>: The unified branch structure with US identifiers facilitates tracking work associated with each user story, regardless of task type.</li>
+</ol>
+</body></html>
+
