@@ -619,6 +619,7 @@ _"As an inventory manager, I want to generate synthetic data for the configured 
   function from `SyntheticDataModelService`.
   
   - **Strategy:**
+    
     **Simulating an HTTP Request:** client.post() is used to send a natural language query and validate the response.
 
     **Validation of HTTP Response:** It ensures that the status code is 200.
@@ -629,6 +630,7 @@ _"As an inventory manager, I want to generate synthetic data for the configured 
     **Verification of Results Format:** It confirms that results is a dictionary and contains the expected keys.
 
   - **Benefits:**
+    
     It verifies the proper integration of the endpoint without relying on an LLM in real-time.
 
     Ensures that the response meets the expected format before being integrated with the front end or other systems.
@@ -639,6 +641,27 @@ _"As an inventory manager, I want to generate synthetic data for the configured 
 
   This test is designed to validate the functionality of the `generate_synthetic_data` method within the `SyntheticDataModelService` class, 
   ensuring that it generates valid SQL `INSERT` statements based on the provided schema.
+
+  - **Strategy:**
+    
+    **Mocking Dependencies:** The test creates a mock `query_adapter` that simulates retrieving the database structure (`MOCK_DB_STRUCTURE`) 
+    and executing queries. It prevents direct interaction with a real database, ensuring controlled testing conditions.
+
+    **Service Invocation:** The method `generate_synthetic_data(iterations=40, schema_name="test")` is called on the 
+    `mock_synthetic_data_service` instance.
+
+    **Validation of Output:** The response must be a `str` type, ensuring it generates SQL statements as expected. The response should 
+    contain `"INSERT INTO"`, confirming that valid SQL statements are generated.
+
+  - **Benefits:**
+    
+    Isolates the service logic from the rest of the system, allowing targeted testing without external dependencies.
+
+    Prevents unintended modifications to an actual database by using mocks.
+
+    Ensures SQL generation correctness before integrating it with the API or a database execution flow.
+  
+    Reduces debugging complexity by testing the function at a unit level rather than relying solely on API-level tests.
 
 <h1>Branching Strategy: GitFlow</h1>
 
