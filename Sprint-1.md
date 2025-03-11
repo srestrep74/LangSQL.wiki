@@ -606,6 +606,20 @@ M4: MVP Launched | End of Week 16 | - Deployed application<br>- Complete documen
 <li>Technology talent attraction program</li>
 </ul>
 
+# Functional Test Case Design
+
+## Functional Tests for US20: Synthetic Data
+_"As an inventory manager, I want to generate synthetic data for the configured database through a settings panel, so that I can test system functionalities without using real data."_
+
+### Associated Tests 
+- `test_generate_synthetic_data_endpoint`
+  This test is designed to verify that the `/api/text-to-sql/generate_synthetic_data` endpoint functions correctly without the need to run 
+  the server or make a real request. This is achieved using `unittest.mock.patch`, which allows us to simulate the `generate_synthetic_data` 
+  function from `SyntheticDataModelService`.
+- `test_generate_synthetic_data_service`
+  This test is designed to validate the functionality of the `generate_synthetic_data` method within the `SyntheticDataModelService` class, 
+  ensuring that it generates valid SQL `INSERT` statements based on the provided schema.
+
 <h1>Branching Strategy: GitFlow</h1>
 
 <h2>Strategy Description</h2>
