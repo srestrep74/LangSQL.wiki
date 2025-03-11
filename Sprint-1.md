@@ -663,6 +663,33 @@ _"As an inventory manager, I want to generate synthetic data for the configured 
   
     Reduces debugging complexity by testing the function at a unit level rather than relying solely on API-level tests.
 
+## Functional Tests for US10: Alert Configuration
+_"As an inventory administrator, I want to configure alerts based on different product attributes so that I can receive notifications when certain conditions are met."_
+
+### Associated Tests 
+- `test_create_alerts`
+
+  This test is designed to verify that the `/api/alerts/create` endpoint correctly processes a request to create an alert based on a natural 
+  language prompt, ensuring that a corresponding SQL query is generated and included in the response.
+  
+  - **Strategy:**
+    
+    **Simulating an HTTP Request:** A `POST` request is sent to `/api/alerts/create` with a JSON payload containing: `notification_emails`, 
+    `prompt`, `expiration_date`.
+
+    **Validation of HTTP Response:** The test ensures that the status code is `200`, confirming that the request was successfully processed.
+
+    **Validation of Response Content:** It checks that the response contains the `status: "success"` and a success message. The response must 
+    include a `sql_query` field inside `data`, verifying that the system correctly translates the natural language prompt into an SQL query.
+
+  - **Benefits:**
+    
+    Ensures correct integration between the API and the logic responsible for processing natural language queries.
+
+    Confirms that SQL query generation works as expected before alerts are stored or executed.
+
+    Detects errors early by ensuring that all required fields are present in the response.
+
 <h1>Branching Strategy: GitFlow</h1>
 
 <h2>Strategy Description</h2>
