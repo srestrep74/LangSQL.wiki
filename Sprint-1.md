@@ -771,6 +771,86 @@ _"As a user, I want to interact with a chat interface to send queries and receiv
 
     **User Experience:** Validates that the chat interface provides a smooth and intuitive experience, including proper message sequencing and input field behavior.
 
+# Linters and Static Code Validators
+
+## Frontend: ESLint
+
+### Why ESLint?
+- **Widely Adopted:** ESLint is one of the most popular linters for JavaScript and TypeScript, used by a large percentage of the developer community. Many team members were already familiar with it, reducing the learning curve.
+- **Customizable:** ESLint allows us to define custom rules and extend configurations (e.g., Airbnb, Standard) to fit our project's needs.
+- **TypeScript Support:** ESLint integrates seamlessly with TypeScript, ensuring type safety and catching potential errors at build time.
+- **Automated Fixes:** ESLint can automatically fix many common issues, saving time during development.
+- **Consistency:** It enforces a consistent coding style across the entire codebase, making it easier for multiple developers to collaborate.
+
+### Configuration
+- We use the **Airbnb JavaScript/TypeScript Style Guide** as the base configuration, which is a well-established standard in the industry.
+- Additional rules are added to align with our project's specific requirements (e.g., enforcing TypeScript types, avoiding `any`).
+- ESLint runs as part of our pre-commit hooks and CI/CD pipeline to ensure code quality before merging.
+
+### Benefits
+- Catches potential bugs and errors early in the development process.
+- Ensures a consistent coding style, improving readability and maintainability.
+- Reduces code review time by automatically enforcing best practices.
+
+---
+
+## Backend: autopep8 and flake8
+
+### Why autopep8 and flake8?
+- **autopep8:**
+  - **Code Formatting:** autopep8 automatically formats Python code to comply with **PEP 8**, the official Python style guide. This ensures consistency across the codebase.
+  - **Ease of Use:** It requires minimal configuration and integrates seamlessly with most IDEs and CI/CD pipelines.
+  - **Team Familiarity:** Many team members were already familiar with PEP 8 and autopep8, making adoption straightforward.
+
+- **flake8:**
+  - **Linting:** flake8 combines multiple tools (PyFlakes, pycodestyle, and McCabe complexity checker) to provide comprehensive linting for Python code.
+  - **Error Detection:** It catches syntax errors, undefined variables, and other issues that could lead to bugs.
+  - **Custom Rules:** flake8 allows us to add custom rules and ignore specific warnings, tailoring it to our project's needs.
+
+### Configuration
+- **autopep8:**
+  - Configured to format code according to PEP 8 standards.
+  - Integrated into pre-commit hooks and CI/CD pipelines to ensure consistent formatting.
+
+- **flake8:**
+  - Configured with a `.flake8` file to ignore specific warnings (e.g., line length in certain cases) and enforce custom rules.
+  - Runs as part of the CI/CD pipeline to ensure code quality before merging.
+
+### Benefits
+- **autopep8:**
+  - Ensures consistent code formatting, improving readability and maintainability.
+  - Reduces manual effort by automatically formatting code.
+
+- **flake8:**
+  - Catches potential bugs and errors early in the development process.
+  - Enforces coding standards, reducing code review time and improving collaboration.
+
+---
+
+## Why These Tools Were Chosen
+1. **Team Familiarity:** Many team members were already experienced with ESLint, autopep8, and flake8, which minimized the learning curve and sped up adoption.
+2. **Industry Standards:** These tools are widely used in the industry and have strong community support, ensuring reliability and continuous improvement.
+3. **Integration:** ESLint, autopep8, and flake8 integrate seamlessly with our development workflow, including IDEs, pre-commit hooks, and CI/CD pipelines.
+4. **Consistency:** By enforcing consistent coding styles and catching errors early, these tools help maintain a high-quality codebase, even as the team grows.
+5. **Automation:** The ability to automatically fix issues (ESLint and autopep8) and enforce rules (flake8) reduces manual effort and ensures compliance with coding standards.
+
+---
+
+## How to Use These Tools
+### Frontend (ESLint)
+- Run `eslint .` to lint the entire project.
+- Use `eslint --fix .` to automatically fix fixable issues.
+- Configure your IDE to run ESLint on save for real-time feedback.
+
+### Backend (autopep8 and flake8)
+- Run `autopep8 --in-place --aggressive <file>` to format a specific file.
+- Use `flake8 .` to lint the entire project.
+- Configure your IDE to run autopep8 and flake8 on save for real-time feedback.
+
+---
+
+By using ESLint, autopep8, and flake8, we ensure that our codebase is clean, consistent, and free of common errors, enabling our team to deliver high-quality software efficiently.
+
 <h1>Branching Strategy: GitFlow</h1>
 
 <h2>Strategy Description</h2>
