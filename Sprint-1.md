@@ -690,6 +690,87 @@ _"As an inventory administrator, I want to configure alerts based on different p
 
     Detects errors early by ensuring that all required fields are present in the response.
 
+## Functional Tests for US5: Interactive Chat Interface
+_"As a user, I want to interact with a chat interface to send queries and receive responses, so that I can retrieve data and handle errors effectively."_
+
+### Associated Tests 
+- `Chat Interface E2E Tests`
+
+  This Cypress test suite is designed to validate the end-to-end functionality of the chat interface, ensuring that users can interact with the system as expected. The tests cover various scenarios, including sending messages, handling errors, and verifying UI components.
+
+  - **Strategy:**
+    
+    **Mocking API Responses:** The `cy.intercept` method is used to mock API responses for the `/api/text-to-sql/proccess_query` endpoint. This allows the tests to simulate both successful and error responses without relying on a live backend.
+
+    **UI Validation:** The tests verify that the chat interface components (e.g., input field, send button, message container) are visible and behave as expected.
+
+    **User Interaction:** The tests simulate user actions, such as typing messages, pressing Enter, and clicking the send button, to ensure the interface responds correctly.
+
+    **Error Handling:** A specific test case simulates an error response from the API to ensure the chat interface displays an appropriate error message.
+
+    **Message Sequence:** The tests validate that multiple messages are displayed in the correct order, ensuring the chat history is maintained properly.
+
+  - **Test Cases:**
+
+    **1. Loading the Chat Interface:**
+      - **Description:** Verifies that the chat interface components are visible when the page loads.
+      - **Steps:**
+        - Visit the `/query` page.
+        - Check that the `.chat-container`, `.chat-input`, and `.btn-custom-send` elements are visible.
+      - **Expected Result:** All components should be visible.
+
+    **2. Preventing Empty Messages:**
+      - **Description:** Ensures that empty messages (or messages with only spaces) are not sent.
+      - **Steps:**
+        - Type a space in the input field and press Enter.
+        - Verify that no chat messages are displayed.
+      - **Expected Result:** No messages should appear in the chat history.
+
+    **3. Sending a Message:**
+      - **Description:** Validates that a user can send a message and see it displayed in the chat.
+      - **Steps:**
+        - Type a message (e.g., "Show me sales data") and press Enter.
+        - Verify that the message appears in the chat history.
+      - **Expected Result:** The user's message should be displayed in the `.user-message` container.
+
+    **4. Handling Error Responses:**
+      - **Description:** Ensures that the chat interface correctly displays an error message when the API returns an error.
+      - **Steps:**
+        - Type a message that triggers a simulated error (e.g., "This will cause an error").
+        - Wait for the API response and verify that the error message is displayed.
+      - **Expected Result:** The chat should display a message like "Error processing your query".
+
+    **5. Clearing the Input Field:**
+      - **Description:** Verifies that the input field is cleared after sending a message.
+      - **Steps:**
+        - Type a message and press Enter.
+        - Check that the input field is empty.
+      - **Expected Result:** The input field should have no value after sending the message.
+
+    **6. Sending a Message via Send Button:**
+      - **Description:** Ensures that the send button works as expected.
+      - **Steps:**
+        - Type a message and click the send button.
+        - Verify that the message appears in the chat history.
+      - **Expected Result:** The user's message should be displayed in the `.user-message` container.
+
+    **7. Displaying Multiple Messages:**
+      - **Description:** Validates that multiple messages are displayed in the correct order.
+      - **Steps:**
+        - Send two messages in sequence (e.g., "First query" and "Second query").
+        - Verify that both messages appear in the chat history in the correct order.
+      - **Expected Result:** The first message should appear before the second message in the chat history.
+
+  - **Benefits:**
+    
+    **End-to-End Validation:** Ensures that the chat interface works as expected from the user's perspective, covering both UI and API interactions.
+
+    **Error Handling:** Confirms that the system gracefully handles errors and provides meaningful feedback to the user.
+
+    **Maintainability:** By mocking API responses, the tests are isolated from backend dependencies, making them more reliable and easier to maintain.
+
+    **User Experience:** Validates that the chat interface provides a smooth and intuitive experience, including proper message sequencing and input field behavior.
+
 <h1>Branching Strategy: GitFlow</h1>
 
 <h2>Strategy Description</h2>
