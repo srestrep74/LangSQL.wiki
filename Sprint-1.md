@@ -771,6 +771,67 @@ _"As a user, I want to interact with a chat interface to send queries and receiv
 
     **User Experience:** Validates that the chat interface provides a smooth and intuitive experience, including proper message sequencing and input field behavior.
 
+## Functional Tests for US8: Natural Language to SQL
+
+_"As a user, I want to convert natural language queries into SQL statements through an API endpoint, so that I can retrieve relevant information from the database without writing SQL."_
+
+### Associated Tests 
+- `test_lang_to_sql_endpoint`
+
+  This test is designed to verify that the `/api/text-to-sql/process_query` endpoint functions correctly without the need to run the server or make a real request. The test ensures that the endpoint properly processes natural language queries and returns correctly structured SQL results.
+
+  - **Strategy:**
+    
+    **Simulating an HTTP Request:** `client.post()` is used to send a natural language query and validate the response.
+    
+    **Validation of HTTP Response:** Ensures that the status code is `200`.
+    
+    **Validation of Response Structure:** Checks that the response contains the status: `"success"` and that the returned data has the correct structure (`header`, `sql_results`).
+    
+    **Verification of Results Format:** Confirms that `results` is a dictionary and contains the expected keys.
+
+  - **Test Cases:**
+
+    **1. Successful Query Execution:**
+      - **Description:** Ensures that a valid natural language query is correctly processed.
+      - **Steps:**
+        - Send a request with a valid user query.
+        - Verify that the response status is `200`.
+        - Check that the SQL results are correctly structured.
+      - **Expected Result:** The response should contain a valid SQL statement and query results.
+
+    **2. Handling Invalid Queries:**
+      - **Description:** Verifies that the API returns an appropriate error for malformed queries.
+      - **Steps:**
+        - Send a request with an invalid or ambiguous query.
+        - Check the response for an error message.
+      - **Expected Result:** The system should return an error message indicating the issue.
+
+    **3. Schema Name Validation:**
+      - **Description:** Ensures that the API properly handles requests with incorrect schema names.
+      - **Steps:**
+        - Send a request with an invalid schema name.
+        - Check if the response contains an appropriate error message.
+      - **Expected Result:** The system should return a validation error indicating an unknown schema.
+
+    **4. Response Time Validation:**
+      - **Description:** Confirms that the API responds within an acceptable time frame.
+      - **Steps:**
+        - Measure the response time for a valid query.
+      - **Expected Result:** The response should be received within a reasonable duration (e.g., <2 seconds).
+
+  - **Benefits:**
+    
+    **Ensures API Reliability:** Verifies that the endpoint correctly processes user queries under different conditions.
+    
+    **Error Handling Validation:** Confirms that the system gracefully handles invalid inputs and schema mismatches.
+    
+    **Performance Benchmarking:** Helps identify potential bottlenecks by evaluating response times.
+    
+    **Structured Verification:** Covers multiple test scenarios to ensure a robust implementation of the endpoint.
+
+
+
 # Linters and Static Code Validators
 
 ## Frontend: ESLint
