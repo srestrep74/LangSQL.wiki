@@ -46,7 +46,7 @@
 <li class="whitespace-normal break-words" index="2">Basic implementation included in the price to reduce friction.</li>
 </ul>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Adjusted Marketing and Sales Budget (Monthly in COP)</h2>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 Category | Activity | Monthly Budget (COP)
 -- | -- | --
 Digital Marketing | SEO content and blog | 1,200,000
@@ -59,7 +59,6 @@ Materials | Documentation and success cases | 400,000
 Contingency |   | 300,000
 TOTAL |   | 10,000,000
 
-</pre>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Success Metrics and KPIs (Adjusted)</h2>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Marketing Metrics</h3>
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7" depth="0">
