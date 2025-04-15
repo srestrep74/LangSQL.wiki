@@ -88,26 +88,29 @@ TOTAL |   | 10,000,000
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
 
-ITEMS | SOURCES (Own - Entrepreneurial Team)
+### Pre-operation Budget
+
+ITEMS | AMOUNT (COP)
 -- | --
 **PERSONNEL** |
-- Developers (4) x 6 months | 96,000,000
-- Project Manager (1) x 6 months | 24,000,000
+Developers (4) x 6 months | 96,000,000
+Project Manager (1) x 6 months | 24,000,000
 **EQUIPMENT** |
-- Development computers (5) | 12,500,000
+Development computers (5) | 12,500,000
 **SOFTWARE** |
-- Test servers | 5,000,000
-- LLM API services (development) | 5,000,000
+Test servers | 5,000,000
+LLM API services (development) | 5,000,000
 **MATERIALS** |
-- Virtual office supplies | 1,000,000
+Virtual office supplies | 1,000,000
 **TECHNICAL SERVICES** |
-- Consulting and external QA | 15,000,000
+Consulting and external QA | 15,000,000
 **PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION** |
-- Intellectual property registration | 5,000,000
-- Legal company establishment | 12,000,000
+Intellectual property registration | 5,000,000
+Legal company establishment | 12,000,000
 **TRAVEL** |
-- Meetings with potential pilot clients | 5,000,000
+Meetings with potential pilot clients | 5,000,000
 **TOTAL** | **180,500,000**
+
 
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Operational Budget</h2>
