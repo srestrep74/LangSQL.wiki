@@ -88,95 +88,97 @@ TOTAL |   | 10,000,000
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
 
-<table>
-  <thead>
+<table class="table-auto border-collapse border border-gray-300 w-full mt-4 text-sm">
+  <thead class="bg-gray-100">
     <tr>
-      <th>ITEMS</th>
-      <th>SOURCES</th>
+      <th class="border border-gray-300 px-4 py-2">ITEMS</th>
+      <th class="border border-gray-300 px-4 py-2">SOURCES</th>
     </tr>
     <tr>
-      <th></th>
-      <th>Own (entrepreneurial team)</th>
+      <th class="border border-gray-300 px-4 py-2"></th>
+      <th class="border border-gray-300 px-4 py-2">Own (entrepreneurial team)</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>PERSONNEL</td>
-      <td></td>
+    <!-- PERSONNEL -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">PERSONNEL</td>
     </tr>
     <tr>
-      <td>- Developers (4) x 6 months</td>
-      <td>96,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Developers (4) x 6 months</td>
+      <td class="border border-gray-300 px-4 py-2">96,000,000</td>
     </tr>
     <tr>
-      <td>- Project Manager (1) x 6 months</td>
-      <td>24,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Project Manager (1) x 6 months</td>
+      <td class="border border-gray-300 px-4 py-2">24,000,000</td>
+    </tr>
+
+    <!-- EQUIPMENT -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">EQUIPMENT</td>
     </tr>
     <tr>
-      <td>EQUIPMENT</td>
-      <td></td>
-      <td></td>
+      <td class="border border-gray-300 px-4 py-2">- Development computers (5)</td>
+      <td class="border border-gray-300 px-4 py-2">12,500,000</td>
+    </tr>
+
+    <!-- SOFTWARE -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">SOFTWARE</td>
     </tr>
     <tr>
-      <td>- Development computers (5)</td>
-      <td>12,500,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Test servers</td>
+      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
     </tr>
     <tr>
-      <td>SOFTWARE</td>
-      <td></td>
-      <td></td>
+      <td class="border border-gray-300 px-4 py-2">- LLM API services (development)</td>
+      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
+    </tr>
+
+    <!-- MATERIALS -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">MATERIALS</td>
     </tr>
     <tr>
-      <td>- Legal company establishment</td>
-      <td>12,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Virtual office supplies</td>
+      <td class="border border-gray-300 px-4 py-2">1,000,000</td>
+    </tr>
+
+    <!-- TECHNICAL SERVICES -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">TECHNICAL SERVICES</td>
     </tr>
     <tr>
-      <td>- Test servers</td>
-      <td>5,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Consulting and external QA</td>
+      <td class="border border-gray-300 px-4 py-2">15,000,000</td>
+    </tr>
+
+    <!-- PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</td>
     </tr>
     <tr>
-      <td>- LLM API services (development)</td>
-      <td>5,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Intellectual property registration</td>
+      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
     </tr>
     <tr>
-      <td>MATERIALS</td>
-      <td></td>
-      <td></td>
+      <td class="border border-gray-300 px-4 py-2">- Legal company establishment</td>
+      <td class="border border-gray-300 px-4 py-2">12,000,000</td>
+    </tr>
+
+    <!-- TRAVEL -->
+    <tr class="bg-gray-50">
+      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">TRAVEL</td>
     </tr>
     <tr>
-      <td>- Virtual office supplies</td>
-      <td>1,000,000</td>
+      <td class="border border-gray-300 px-4 py-2">- Meetings with potential pilot clients</td>
+      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
     </tr>
-    <tr>
-      <td>TECHNICAL SERVICES</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>- Consulting and external QA</td>
-      <td>15,000,000</td>
-    </tr>
-    <tr>
-      <td>PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>- Intellectual property registration</td>
-      <td>5,000,000</td>
-    </tr>
-    <tr>
-      <td>TRAVEL</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>- Meetings with potential pilot clients</td>
-      <td>5,000,000</td>
-    </tr>
-    <tr>
-      <td>TOTAL</td>
-      <td>180,500,000</td>
+
+    <!-- TOTAL -->
+    <tr class="bg-gray-100 font-bold">
+      <td class="border border-gray-300 px-4 py-2">TOTAL</td>
+      <td class="border border-gray-300 px-4 py-2">180,500,000</td>
     </tr>
   </tbody>
 </table>
