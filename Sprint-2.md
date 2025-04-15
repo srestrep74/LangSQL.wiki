@@ -87,7 +87,7 @@ TOTAL |   | 10,000,000
 <h1 class="text-2xl font-bold mt-1 text-text-100" level="1">Finances</h1>
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 ITEMS | SOURCES | TOTAL
 -- | -- | --
   | Own (entrepreneurial team) | Other sources
@@ -110,11 +110,9 @@ TRAVEL |   |  
 - Meetings with potential pilot clients | 5,000,000 | -
 TOTAL | 180,500,000 | -
 
-</pre>
-
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Operational Budget</h2>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Fixed Costs (Monthly value)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 Item | Monthly value (COP)
 -- | --
 Personnel |  
@@ -138,10 +136,8 @@ Administration |  
 - Accounting and legal | 2,000,000
 TOTAL MONTHLY FIXED COSTS | 45,986,000
 
-</pre>
-
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Variable Costs (Per client/unit)</h3>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 Item | Value per client (COP)
 -- | --
 Implementation costs |  
@@ -159,14 +155,11 @@ Training costs |  
 - Customized educational material | 200,000
 TOTAL VARIABLE COSTS PER NEW CLIENT | 5,580,000
 
-</pre>
-
 <p class="whitespace-pre-wrap break-words"><strong>Monthly variable costs per package:</strong></p>
-<pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 Package | Users | Average queries | Monthly API cost | Other costs | Monthly total
 -- | -- | -- | -- | -- | --
 Basic | 5 | 500 | 450,000 COP | 100,000 COP | 550,000 COP
 Professional | 25 | 2,500 | 1,620,000 COP | 300,000 COP | 1,920,000 COP
 Enterprise | 50+ | 5,000+ | 3,600,000 COP | 600,000 COP | 4,200,000 COP
 
-</pre>
