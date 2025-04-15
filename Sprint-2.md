@@ -88,100 +88,27 @@ TOTAL |   | 10,000,000
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
 
-<table class="table-auto border-collapse border border-gray-300 w-full mt-4 text-sm">
-  <thead class="bg-gray-100">
-    <tr>
-      <th class="border border-gray-300 px-4 py-2">ITEMS</th>
-      <th class="border border-gray-300 px-4 py-2">SOURCES</th>
-    </tr>
-    <tr>
-      <th class="border border-gray-300 px-4 py-2"></th>
-      <th class="border border-gray-300 px-4 py-2">Own (entrepreneurial team)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!-- PERSONNEL -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">PERSONNEL</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Developers (4) x 6 months</td>
-      <td class="border border-gray-300 px-4 py-2">96,000,000</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Project Manager (1) x 6 months</td>
-      <td class="border border-gray-300 px-4 py-2">24,000,000</td>
-    </tr>
+ITEMS | SOURCES (Own - Entrepreneurial Team)
+-- | --
+**PERSONNEL** |
+- Developers (4) x 6 months | 96,000,000
+- Project Manager (1) x 6 months | 24,000,000
+**EQUIPMENT** |
+- Development computers (5) | 12,500,000
+**SOFTWARE** |
+- Test servers | 5,000,000
+- LLM API services (development) | 5,000,000
+**MATERIALS** |
+- Virtual office supplies | 1,000,000
+**TECHNICAL SERVICES** |
+- Consulting and external QA | 15,000,000
+**PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION** |
+- Intellectual property registration | 5,000,000
+- Legal company establishment | 12,000,000
+**TRAVEL** |
+- Meetings with potential pilot clients | 5,000,000
+**TOTAL** | **180,500,000**
 
-    <!-- EQUIPMENT -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">EQUIPMENT</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Development computers (5)</td>
-      <td class="border border-gray-300 px-4 py-2">12,500,000</td>
-    </tr>
-
-    <!-- SOFTWARE -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">SOFTWARE</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Test servers</td>
-      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- LLM API services (development)</td>
-      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
-    </tr>
-
-    <!-- MATERIALS -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">MATERIALS</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Virtual office supplies</td>
-      <td class="border border-gray-300 px-4 py-2">1,000,000</td>
-    </tr>
-
-    <!-- TECHNICAL SERVICES -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">TECHNICAL SERVICES</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Consulting and external QA</td>
-      <td class="border border-gray-300 px-4 py-2">15,000,000</td>
-    </tr>
-
-    <!-- PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Intellectual property registration</td>
-      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Legal company establishment</td>
-      <td class="border border-gray-300 px-4 py-2">12,000,000</td>
-    </tr>
-
-    <!-- TRAVEL -->
-    <tr class="bg-gray-50">
-      <td class="border border-gray-300 px-4 py-2 font-semibold" colspan="2">TRAVEL</td>
-    </tr>
-    <tr>
-      <td class="border border-gray-300 px-4 py-2">- Meetings with potential pilot clients</td>
-      <td class="border border-gray-300 px-4 py-2">5,000,000</td>
-    </tr>
-
-    <!-- TOTAL -->
-    <tr class="bg-gray-100 font-bold">
-      <td class="border border-gray-300 px-4 py-2">TOTAL</td>
-      <td class="border border-gray-300 px-4 py-2">180,500,000</td>
-    </tr>
-  </tbody>
-</table>
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Operational Budget</h2>
 
