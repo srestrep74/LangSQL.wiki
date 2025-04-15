@@ -88,78 +88,326 @@ TOTAL |   | 10,000,000
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
 
-ITEMS | SOURCES | TOTAL
--- | -- | --
-  | Own (entrepreneurial team) | Other sources
-PERSONNEL |   |  
-- Developers (4) x 6 months | 96,000,000 | -
-- Project Manager (1) x 6 months | 24,000,000 | -
-EQUIPMENT |   |  
-- Development computers (5) | 12,500,000 | -
-SOFTWARE |   |  
-- Legal company establishment | 12,000,000 | -
-- Test servers | 5,000,000 | -
-- LLM API services (development) | 5,000,000 | -
-MATERIALS |   |  
-- Virtual office supplies | 1,000,000 | -
-TECHNICAL SERVICES |   |  
-- Consulting and external QA | 15,000,000 | -
-PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION |   |  
-- Intellectual property registration | 5,000,000 | -
-TRAVEL |   |  
-- Meetings with potential pilot clients | 5,000,000 | -
-TOTAL | 180,500,000 | -
+<table>
+  <thead>
+    <tr>
+      <th>ITEMS</th>
+      <th>SOURCES</th>
+      <th>TOTAL</th>
+    </tr>
+    <tr>
+      <th></th>
+      <th>Own (entrepreneurial team)</th>
+      <th>Other sources</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PERSONNEL</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Developers (4) x 6 months</td>
+      <td>96,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>- Project Manager (1) x 6 months</td>
+      <td>24,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>EQUIPMENT</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Development computers (5)</td>
+      <td>12,500,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>SOFTWARE</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Legal company establishment</td>
+      <td>12,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>- Test servers</td>
+      <td>5,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>- LLM API services (development)</td>
+      <td>5,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>MATERIALS</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Virtual office supplies</td>
+      <td>1,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>TECHNICAL SERVICES</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Consulting and external QA</td>
+      <td>15,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Intellectual property registration</td>
+      <td>5,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>TRAVEL</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Meetings with potential pilot clients</td>
+      <td>5,000,000</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>TOTAL</td>
+      <td>180,500,000</td>
+      <td>-</td>
+    </tr>
+  </tbody>
+</table>
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Operational Budget</h2>
+
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Fixed Costs (Monthly value)</h3>
 
-Item | Monthly value (COP)
--- | --
-Personnel |  
-- Developers (4) | 16,000,000
-- Technical support (2) | 8,000,000
-Infrastructure |  
-- MongoDB Atlas M30 (2 vCPUs, 8GB RAM) | 1,836,000 (USD 510/month)
-- Azure services (basic) | 5,400,000 (estimated)
-- Security and backups | 2,000,000
-Marketing and Sales (according to strategy) |  
-- Sales team (2 representatives) | 4,000,000
-- Commissions (variable) | 1,000,000
-- SEO content and blog | 1,200,000
-- LinkedIn advertising | 1,800,000
-- Webinar production | 800,000
-- CRM tools | 500,000
-- Documentation and success cases | 400,000
-- Contingency | 300,000
-Administration |  
-- Digital services (collaborative tools) | 750,000
-- Accounting and legal | 2,000,000
-TOTAL MONTHLY FIXED COSTS | 45,986,000
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Monthly value (COP)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Personnel</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Developers (4)</td>
+      <td>16,000,000</td>
+    </tr>
+    <tr>
+      <td>- Technical support (2)</td>
+      <td>8,000,000</td>
+    </tr>
+    <tr>
+      <td>Infrastructure</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- MongoDB Atlas M30 (2 vCPUs, 8GB RAM)</td>
+      <td>1,836,000 (USD 510/month)</td>
+    </tr>
+    <tr>
+      <td>- Azure services (basic)</td>
+      <td>5,400,000 (estimated)</td>
+    </tr>
+    <tr>
+      <td>- Security and backups</td>
+      <td>2,000,000</td>
+    </tr>
+    <tr>
+      <td>Marketing and Sales (according to strategy)</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Sales team (2 representatives)</td>
+      <td>4,000,000</td>
+    </tr>
+    <tr>
+      <td>- Commissions (variable)</td>
+      <td>1,000,000</td>
+    </tr>
+    <tr>
+      <td>- SEO content and blog</td>
+      <td>1,200,000</td>
+    </tr>
+    <tr>
+      <td>- LinkedIn advertising</td>
+      <td>1,800,000</td>
+    </tr>
+    <tr>
+      <td>- Webinar production</td>
+      <td>800,000</td>
+    </tr>
+    <tr>
+      <td>- CRM tools</td>
+      <td>500,000</td>
+    </tr>
+    <tr>
+      <td>- Documentation and success cases</td>
+      <td>400,000</td>
+    </tr>
+    <tr>
+      <td>- Contingency</td>
+      <td>300,000</td>
+    </tr>
+    <tr>
+      <td>Administration</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Digital services (collaborative tools)</td>
+      <td>750,000</td>
+    </tr>
+    <tr>
+      <td>- Accounting and legal</td>
+      <td>2,000,000</td>
+    </tr>
+    <tr>
+      <td><strong>TOTAL MONTHLY FIXED COSTS</strong></td>
+      <td><strong>45,986,000</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Variable Costs (Per client/unit)</h3>
 
-Item | Value per client (COP)
--- | --
-Implementation costs |  
-- Initial setup (engineering hours) | 1,200,000
-- Integration with client databases | 800,000
-- Customized synthetic data generation | 500,000
-API and processing costs |  
-- Gemini 2.5 Pro API consumption (based on screenshot prices) |  
-• Input (average 200,000 tokens/month) | 720,000 (USD 200)
-• Output (average 200,000 tokens/month) | 1,800,000 (USD 500)
-- Additional storage (per GB) | 10,000
-- Additional processing (per hour) | 50,000
-Training costs |  
-- Training sessions (per hour) | 300,000
-- Customized educational material | 200,000
-TOTAL VARIABLE COSTS PER NEW CLIENT | 5,580,000
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Value per client (COP)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Implementation costs</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Initial setup (engineering hours)</td>
+      <td>1,200,000</td>
+    </tr>
+    <tr>
+      <td>- Integration with client databases</td>
+      <td>800,000</td>
+    </tr>
+    <tr>
+      <td>- Customized synthetic data generation</td>
+      <td>500,000</td>
+    </tr>
+    <tr>
+      <td>API and processing costs</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Gemini 2.5 Pro API consumption (based on screenshot prices)</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>• Input (average 200,000 tokens/month)</td>
+      <td>720,000 (USD 200)</td>
+    </tr>
+    <tr>
+      <td>• Output (average 200,000 tokens/month)</td>
+      <td>1,800,000 (USD 500)</td>
+    </tr>
+    <tr>
+      <td>- Additional storage (per GB)</td>
+      <td>10,000</td>
+    </tr>
+    <tr>
+      <td>- Additional processing (per hour)</td>
+      <td>50,000</td>
+    </tr>
+    <tr>
+      <td>Training costs</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>- Training sessions (per hour)</td>
+      <td>300,000</td>
+    </tr>
+    <tr>
+      <td>- Customized educational material</td>
+      <td>200,000</td>
+    </tr>
+    <tr>
+      <td><strong>TOTAL VARIABLE COSTS PER NEW CLIENT</strong></td>
+      <td><strong>5,580,000</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 <p class="whitespace-pre-wrap break-words"><strong>Monthly variable costs per package:</strong></p>
 
-Package | Users | Average queries | Monthly API cost | Other costs | Monthly total
--- | -- | -- | -- | -- | --
-Basic | 5 | 500 | 450,000 COP | 100,000 COP | 550,000 COP
-Professional | 25 | 2,500 | 1,620,000 COP | 300,000 COP | 1,920,000 COP
-Enterprise | 50+ | 5,000+ | 3,600,000 COP | 600,000 COP | 4,200,000 COP
+<table>
+  <thead>
+    <tr>
+      <th>Package</th>
+      <th>Users</th>
+      <th>Average queries</th>
+      <th>Monthly API cost</th>
+      <th>Other costs</th>
+      <th>Monthly total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Basic</td>
+      <td>5</td>
+      <td>500</td>
+      <td>450,000 COP</td>
+      <td>100,000 COP</td>
+      <td>550,000 COP</td>
+    </tr>
+    <tr>
+      <td>Professional</td>
+      <td>25</td>
+      <td>2,500</td>
+      <td>1,620,000 COP</td>
+      <td>300,000 COP</td>
+      <td>1,920,000 COP</td>
+    </tr>
+    <tr>
+      <td>Enterprise</td>
+      <td>50+</td>
+      <td>5,000+</td>
+      <td>3,600,000 COP</td>
+      <td>600,000 COP</td>
+      <td>4,200,000 COP</td>
+    </tr>
+  </tbody>
+</table>
 
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Break-even Analysis</h3>
+
+<p>With monthly fixed costs of 45,986,000 COP and considering the contribution margins per package, the number of clients needed to reach the break-even point would be:</p>
+
+<ul>
+  <li>If selling only Basic packages: 45,986,000 ÷ (1,900,000 - 550,000) = 34 clients</li>
+  <li>If selling only Professional packages: 45,986,000 ÷ (4,500,000 - 1,920,000) = 18 clients</li>
+  <li>If selling only Enterprise packages: 45,986,000 ÷ (11,000,000 - 4,200,000) = 7 clients</li>
+</ul>
+
+<p>With a realistic mix of packages (40% Basic, 40% Professional, 20% Enterprise), we would need approximately 20 clients to reach the break-even point.</p>
