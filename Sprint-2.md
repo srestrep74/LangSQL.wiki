@@ -88,8 +88,6 @@ TOTAL |   | 10,000,000
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Pre-operation Budget</h2>
 
-### Pre-operation Budget
-
 ITEMS | AMOUNT (COP)
 -- | --
 **PERSONNEL** |
