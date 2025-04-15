@@ -387,6 +387,7 @@ TOTAL |   | 10,000,000
 </table>
 
 <h2 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3"> Service offering</h2>
+
 Plan | Value (COP/month)
 -- | --
 LangSQL - Basic Plan (up to 5 users) | 5,500,000
@@ -412,7 +413,7 @@ Month | Customers (Basic) | Customers (Prof.) | Customers (Enterprise) | Income 
 11 | 7 | 5 | 2 | 124,500,000 | 127,936,000 | -3,436,000
 12 | 8 | 6 | 2 | 146,000,000 | 140,146,000 | 5,854,000
 
-<p class="whitespace-pre-wrap break-words"><Assumptions</strong></p>
+### Assumptions
 
 - No revenue from complementary services or one-time sales is considered.
 
