@@ -386,20 +386,41 @@ TOTAL |   | 10,000,000
   </tbody>
 </table>
 
-<h2 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3"> First Year OP </h2>
+<h2 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3"> Service offering</h2>
+Plan | Value (COP/month)
+-- | --
+LangSQL - Basic Plan (up to 5 users) | 5,500,000
+LangSQL - Professional Plan (up to 25 users) | 10,000,000
+LangSQL - Enterprise Plan (unlimited users) | 18,000,000 (from)
+Additional services (consulting, training, extended implementation) | Included in Enterprise or quoted separately
+
+
+<h2 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3"> First Year Opeation </h2>
 
 Month | Customers (Basic) | Customers (Prof.) | Customers (Enterprise) | Income (COP) | Expenses (COP) | Total 
 -- | -- | -- | -- | -- | -- | --
-1 | 1 | 0 | 0 | 1,900,000 | 18,000,000 | -16,100,000
-2 | 2 | 0 | 0 | 3,800,000 | 18,000,000 | -14,200,000
-3 | 2 | 1 | 0 | 8,300,000 | 18,000,000 | -9,700,000
-4 | 3 | 1 | 0 | 10,200,000 | 18,000,000 | -7,800,000
-5 | 3 | 2 | 0 | 14,700,000 | 18,000,000 | -3,300,000
-6 | 4 | 2 | 0 | 16,600,000 | 18,000,000 | -1,400,000
-7 | 5 | 3 | 0 | 22,100,000 | 18,000,000 | 4,100,000
-8 | 5 | 4 | 0 | 26,600,000 | 18,000,000 | 8,600,000
-9 | 6 | 4 | 1 | 37,600,000 | 18,000,000 | 19,600,000
-10 | 6 | 5 | 1 | 42,100,000 | 18,000,000 | 24,100,000
-11 | 7 | 5 | 2 | 53,100,000 | 18,000,000 | 35,100,000
-12 | 8 | 6 | 2 | 59,500,000 | 18,000,000 | 41,500,000
+1 | 1 | 0 | 0 | 5,500,000 | 52,116,000 | -46,616,000
+2 | 2 | 0 | 0 | 11,000,000 | 58,246,000 | -47,246,000
+3 | 2 | 1 | 0 | 21,000,000 | 64,376,000 | -43,376,000
+4 | 3 | 1 | 0 | 26,500,000 | 70,506,000 | -44,006,000
+5 | 3 | 2 | 0 | 36,500,000 | 76,636,000 | -40,136,000
+6 | 4 | 2 | 0 | 42,000,000 | 82,766,000 | -40,766,000
+7 | 5 | 3 | 0 | 57,500,000 | 94,976,000 | -37,476,000
+8 | 5 | 4 | 0 | 67,500,000 | 101,106,000 | -33,606,000
+9 | 6 | 4 | 1 | 91,000,000 | 111,456,000 | -20,456,000
+10 | 6 | 5 | 1 | 101,000,000 | 117,586,000 | -16,586,000
+11 | 7 | 5 | 2 | 124,500,000 | 127,936,000 | -3,436,000
+12 | 8 | 6 | 2 | 146,000,000 | 140,146,000 | 5,854,000
+
+<p class="whitespace-pre-wrap break-words"><Assumptions</strong></p>
+
+- No revenue from complementary services or one-time sales is considered.
+
+- A progressive acquisition of customers is projected thanks to the sales and marketing strategy.
+
+- It is not considered that customers will cancel their membership.
+
+The annual projection indicates that the business will incur losses during the initial 10 months, with a steadily narrowing loss margin due to increasing revenues. The break-even point is reached around month 11 or month 12, when revenues finally surpass expenses, marking the start of profitability. 
+
+
 
