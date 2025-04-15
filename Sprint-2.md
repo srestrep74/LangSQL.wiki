@@ -93,7 +93,6 @@ TOTAL |   | 10,000,000
     <tr>
       <th>ITEMS</th>
       <th>SOURCES</th>
-      <th>TOTAL</th>
     </tr>
     <tr>
       <th></th>
@@ -104,17 +103,14 @@ TOTAL |   | 10,000,000
     <tr>
       <td>PERSONNEL</td>
       <td></td>
-      <td></td>
     </tr>
     <tr>
       <td>- Developers (4) x 6 months</td>
       <td>96,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>- Project Manager (1) x 6 months</td>
       <td>24,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>EQUIPMENT</td>
@@ -124,7 +120,6 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Development computers (5)</td>
       <td>12,500,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>SOFTWARE</td>
@@ -134,17 +129,14 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Legal company establishment</td>
       <td>12,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>- Test servers</td>
       <td>5,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>- LLM API services (development)</td>
       <td>5,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>MATERIALS</td>
@@ -154,7 +146,6 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Virtual office supplies</td>
       <td>1,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>TECHNICAL SERVICES</td>
@@ -164,7 +155,6 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Consulting and external QA</td>
       <td>15,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</td>
@@ -174,7 +164,6 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Intellectual property registration</td>
       <td>5,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>TRAVEL</td>
@@ -184,12 +173,10 @@ TOTAL |   | 10,000,000
     <tr>
       <td>- Meetings with potential pilot clients</td>
       <td>5,000,000</td>
-      <td>-</td>
     </tr>
     <tr>
       <td>TOTAL</td>
       <td>180,500,000</td>
-      <td>-</td>
     </tr>
   </tbody>
 </table>
