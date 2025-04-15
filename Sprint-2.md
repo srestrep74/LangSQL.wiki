@@ -98,7 +98,6 @@ TOTAL |   | 10,000,000
     <tr>
       <th></th>
       <th>Own (entrepreneurial team)</th>
-      <th>Other sources</th>
     </tr>
   </thead>
   <tbody>
@@ -321,7 +320,7 @@ TOTAL |   | 10,000,000
       <td></td>
     </tr>
     <tr>
-      <td>- Gemini 2.5 Pro API consumption (based on screenshot prices)</td>
+      <td>- Gemini 2.5 Pro API consumption</td>
       <td></td>
     </tr>
     <tr>
@@ -399,15 +398,3 @@ TOTAL |   | 10,000,000
     </tr>
   </tbody>
 </table>
-
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Break-even Analysis</h3>
-
-<p>With monthly fixed costs of 45,986,000 COP and considering the contribution margins per package, the number of clients needed to reach the break-even point would be:</p>
-
-<ul>
-  <li>If selling only Basic packages: 45,986,000 ÷ (1,900,000 - 550,000) = 34 clients</li>
-  <li>If selling only Professional packages: 45,986,000 ÷ (4,500,000 - 1,920,000) = 18 clients</li>
-  <li>If selling only Enterprise packages: 45,986,000 ÷ (11,000,000 - 4,200,000) = 7 clients</li>
-</ul>
-
-<p>With a realistic mix of packages (40% Basic, 40% Professional, 20% Enterprise), we would need approximately 20 clients to reach the break-even point.</p>
