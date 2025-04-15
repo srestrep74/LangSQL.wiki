@@ -351,7 +351,9 @@ Month | Customers (Basic) | Customers (Prof.) | Customers (Enterprise) | Income 
 
 - It is not considered that customers will cancel their membership.
 
-The annual projection indicates that the business will incur losses during the initial 10 months, with a steadily narrowing loss margin due to increasing revenues. The break-even point is reached around month 11 or month 12, when revenues finally surpass expenses, marking the start of profitability. 
+![image](https://github.com/user-attachments/assets/47765c7f-19f2-4361-b9fd-9890a23f6328)
+
+The annual projection indicates that the business will incur losses during the initial 10 months, with a steadily narrowing loss margin due to increasing revenues. The break-even point is reached around month 11 or month 12, when revenues finally surpass expenses, marking the start of profitability. As more clients are acquired, profits will improve, and in the medium term (approximately 5 years), the initial investment will be recovered and pure profit will begin to be generated.
 
 
 
