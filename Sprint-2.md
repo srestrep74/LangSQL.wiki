@@ -356,4 +356,89 @@ Month | Customers (Basic) | Customers (Prof.) | Customers (Enterprise) | Income 
 The annual projection indicates that the business will incur losses during the initial 10 months, with a steadily narrowing loss margin due to increasing revenues. The break-even point is reached around month 11 or month 12, when revenues finally surpass expenses, marking the start of profitability. As more clients are acquired, profits will improve, and in the medium term (approximately 5 years), the initial investment will be recovered and pure profit will begin to be generated.
 
 
+# Usability Testing Protocol
 
+### Project Name  
+**LangSQL**
+
+---
+
+### Main Objective  
+The primary goal of this usability test is to evaluate the user experience of the "LangSQL" web application. This includes assessing how effectively, efficiently, and satisfactorily users can interact with key features such as querying databases in natural language, managing database connections, setting up natural language alerts, and generating synthetic data for empty databases using a Large Language Model (LLM).
+
+---
+
+### Test Logistics
+
+**Test Description**  
+Each test session will involve an individual user completing a series of predefined tasks using LangSQL. The evaluators will observe user interactions to identify usability issues related to navigation, task completion, system feedback, and overall user understanding of the system.
+
+**Location**  
+- In-person: Universidad EAFIT  
+- Remote: Online via Zoom or Google Meet  
+
+**Date**  
+May 13, 2025
+
+**Duration**  
+Approximately 45–60 minutes per participant  
+
+**Participants and Roles**  
+- **Test Facilitator** – Luisa Álvarez (Responsible for guiding the session and interacting with the user)  
+- **Observer** – Sebastian Restrepo (Takes notes, captures key moments, manages the recording)  
+- **Users** – 3–5 participants with basic knowledge of inventory systems or databases  
+- **Technical Support** – Optional (on call in case of system issues)  
+
+**Equipment Required**  
+- Laptop or desktop with internet access  
+- Access to the LangSQL platform  
+- Database credentials for testing  
+- Screen and audio recording software (e.g., Clipchamp, Loom)  
+- Usability evaluation forms (Google Forms or printed)  
+- Timer and notepad for observations  
+
+---
+
+### Session Activity Flow
+
+Each session will follow these steps:
+
+1. **Setup:** Prepare the testing environment, ensure software and internet connection are working.  
+2. **User Briefing:** Welcome the participant and provide a short explanation of the purpose and structure of the session.  
+3. **Task Execution:** The user will complete a series of tasks while thinking aloud. The facilitator may ask pre- and post-task questions.  
+4. **Feedback and Closing:** After completing all tasks, the user will provide final feedback and answer follow-up questions. Thank the user for their participation.
+
+---
+
+### Usability Hypotheses, Tasks, and Questions
+
+| **Hypothesis** | **Task** | **Pre/Post-task Questions** |
+|----------------|----------|-----------------------------|
+| Users can start a chat and ask natural language queries without prior training. | Start a new chat and ask: *“How many products do I have in stock?”* | Before: *Do you feel confident using chat interfaces to interact with systems?*<br>After: *How easy was it to formulate your question and get an answer?* |
+| Users are able to add a new SQL database regardless of the engine type (e.g., PostgreSQL, MySQL). | Use the interface to add a new PostgreSQL database using the provided credentials. | Before: *Have you ever connected to a database manually before?*<br>After: *Did the system guide you clearly through the process?* |
+| Users can set up natural language alerts intuitively, even without technical background. | Create an alert: *“Notify me when there are only 9 units left of product A.”* | Before: *What would you expect to happen after you write the alert?*<br>After: *Did the system understand your alert as expected?* |
+| Users understand and can successfully use the synthetic data generation feature for empty databases. | Select an empty database and trigger the data generation tool. | Before: *What do you expect from a “Generate Data” button?*<br>After: *Was it clear what kind of data was generated and why?* |
+| The overall interface allows users to complete multiple core tasks in a single session without external help. | Create a new chat, ask a question, add a database, set up an alert, and generate synthetic data—all in one session. | After: *At any point, did you feel lost or unsure about what to do next? If yes, when and why?* |
+
+---
+
+### Evaluation Criteria and Metrics (Optional but Recommended)
+
+| **Criterion** | **Metric** | **Acceptable Threshold** |
+|---------------|------------|---------------------------|
+| Task Completion Rate | % of successfully completed tasks | ≥ 90% |
+| Task Efficiency | Average time per task | ≤ 3 minutes |
+| User Satisfaction | Likert scale responses (1–5) | ≥ 4.0 average |
+| Error Rate | Number of errors or restarts per task | ≤ 1 per task |
+| Learnability | Improvement between first and last tasks | ≥ 20% improvement in task time or confidence |
+
+---
+
+### Post-Test Questionnaire Ideas
+
+- What did you like the most about the application?  
+- What did you find confusing or difficult?  
+- Would you use this tool in a real inventory scenario? Why or why not?  
+- What feature would you improve or add to make the app better?
+
+---
