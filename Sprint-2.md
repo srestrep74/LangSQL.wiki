@@ -441,4 +441,7 @@ Each session will follow these steps:
 - Would you use this tool in a real inventory scenario? Why or why not?  
 - What feature would you improve or add to make the app better?
 
+# Evidences
+[Evidences](https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO)
+
 ---
