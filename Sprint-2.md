@@ -441,7 +441,15 @@ Each session will follow these steps:
 - Would you use this tool in a real inventory scenario? Why or why not?  
 - What feature would you improve or add to make the app better?
 
+---
+
+# Functional Test Case Design
+
+| **Functionality** | **Test Type** | **Justification** |
+|-------------------|---------------|--------------------|
+| US10 - Alert Configuration <br> Allows inventory administrators to configure alerts based on product attributes through natural language. | Integration <br> Scenario | An integration test is used to validate how different components (API, alert creation logic, SQL query generation) work together. A scenario-based test ensures the prompt is processed and stored correctly. |
+| US11 - Alert Recipients Configuration <br> Enables modification of recipients associated with alerts. | Integration <br> Scenario | This is an integration test to verify the update mechanism works across API layers and repository logic. It’s also a scenario test that focuses on updating the alert with new recipients and a prompt. |
+| US12 - Alert Generation <br> Automatically sends alerts when predefined conditions are met in the database. | Integration <br> Scenario | The test integrates cron job execution with mock data and services (email, query, repository). It validates the system behavior when an alert condition is triggered, simulating real-world execution flow. |
+
 # Evidences
 [Evidences](https://eafit-my.sharepoint.com/:f:/g/personal/jmgomezp_eafit_edu_co/EiMZ26LswLFAhGjgY2WN0LsB9LS4Ce9aJ-RTAKbPh9uIhw?e=JcK7XO)
-
----
