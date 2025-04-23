@@ -45,7 +45,7 @@
 <li class="whitespace-normal break-words" index="1">Use of documented success cases to accelerate trust.</li>
 <li class="whitespace-normal break-words" index="2">Basic implementation included in the price to reduce friction.</li>
 </ul>
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Adjusted Marketing and Sales Budget (Monthly in COP)</h2>
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Marketing and Sales Budget (Monthly in COP)</h2>
 
 Category | Activity | Monthly Budget (COP)
 -- | -- | --
