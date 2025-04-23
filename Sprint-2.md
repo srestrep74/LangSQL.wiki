@@ -19,7 +19,7 @@
 <li class="whitespace-normal break-words" index="2">Gradual creation of specific landing pages for user profiles.</li>
 </ul>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Sales Strategy</h2>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">1. Adjusted Acquisition Model</h3>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">1. Acquisition Model</h3>
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7" depth="0">
 <li class="whitespace-normal break-words" index="0"><strong>Personalized Free Trial</strong>: Simplified version with generic synthetic data for the retail sector.</li>
 <li class="whitespace-normal break-words" index="1"><strong>Personalized Demo</strong>: Virtual sessions with qualified prospects.</li>
@@ -59,7 +59,7 @@ Materials | Documentation and success cases | 400,000
 Contingency |   | 300,000
 TOTAL |   | 10,000,000
 
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Success Metrics and KPIs (Adjusted)</h2>
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Success Metrics and KPIs</h2>
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3">Marketing Metrics</h3>
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7" depth="0">
 <li class="whitespace-normal break-words" index="0">Qualified web traffic: 2,000 monthly visits by Q4 2026</li>
