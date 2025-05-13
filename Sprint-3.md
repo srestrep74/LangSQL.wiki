@@ -344,3 +344,6 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 | **What would you improve?** | Mejor guía para registro/login <br> _Better sign-up/login guidance_ | Visibilidad de contraseña, aclarar destinatario del correo <br> _Password visibility, clarify email recipient_ | Estilo visual y claridad de errores <br> _Visual style and better error clarity_ |
 
 ---
+
+# User Manual
+[User Manual Link](https://github.com/srestrep74/LangSQL/wiki/User-Manua)
