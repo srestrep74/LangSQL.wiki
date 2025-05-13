@@ -346,4 +346,4 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 ---
 
 # User Manual
-[User Manual Link](https://github.com/srestrep74/LangSQL/wiki/User-Manua)
+[User Manual Link](https://github.com/srestrep74/LangSQL/wiki/User-Manual)
