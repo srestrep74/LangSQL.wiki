@@ -411,6 +411,6 @@ The **Configuration** page enables users to:
 4. Re-save configuration  
 
 ### **Screenshot Example**  
-![Configuration Interface](image.png)  
+![image](https://github.com/user-attachments/assets/5582a013-8f01-4c31-88b0-7b845aa651b9)
 *Figure 9: Database connection form with input fields.*  
 
