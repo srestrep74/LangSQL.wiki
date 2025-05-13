@@ -220,7 +220,7 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 | Observer              | Sebastian Restrepo  |
 | User 1                | Aicardo López       |
 | User 2                | Celeste López       |
-| User 3                | Maryi Catalina      |
+| User 3                | Maryi Álvarez       |
 
 ---
 
@@ -247,7 +247,7 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 
 ## Participant Feedback
 
-### **Aicardo** (Intermediate tech level)
+### **Aicardo López** (Intermediate tech level)
 
 #### Positive Feedback
 
@@ -270,7 +270,7 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 
 ---
 
-### **Celeste** (Non-technical user)
+### **Celeste López** (Non-technical user)
 
 #### Positive Feedback
 
@@ -296,7 +296,7 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 
 ---
 
-### **Maryi** (Basic tech level)
+### **Maryi Álvarez** (Basic tech level)
 
 #### Positive Feedback
 
@@ -336,7 +336,7 @@ The objective of this test is to evaluate the usability of the LangSQL platform 
 
 ## Post-test Questions
 
-| Question | Aicardo | Celeste | Maryi |
+| Question | Aicardo López | Celeste López | Maryi Álvarez |
 |---------|---------|---------|-------|
 | **What did you like most?** | Generación de datos, consultas naturales <br> _Data generation, natural queries_ | Alertas naturales, chat amigable <br> _Natural alerts, friendly chat_ | Interfaz clara y centralizada <br> _Clear and centralized interface_ |
 | **What was confusing or difficult?** | _“Login sin instrucciones, sin ver la contraseña.”_ <br> _"Login without instructions, can't see the password."_ | _“El correo de la alerta fue ambiguo.”_ <br> _"Alert email was unclear."_ | _“Textos ocultos y errores poco claros.”_ <br> _"Hidden texts and unclear errors."_ |
